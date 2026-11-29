@@ -1,0 +1,838 @@
+[
+  {
+    "ArtifactName": "example-org/search-gateway",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "scripts/deploy.sh",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "aws-access-key-id",
+            "Category": "secret",
+            "Severity": "CRITICAL",
+            "Title": "Exposed secret",
+            "StartLine": 73,
+            "x_finding_id": "TRV-S-0001",
+            "x_first_seen": "2026-11-27",
+            "x_verified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/mobile-in-app-chat",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "src/settings.py",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "aws-access-key-id",
+            "Category": "secret",
+            "Severity": "CRITICAL",
+            "Title": "Exposed secret",
+            "StartLine": 148,
+            "x_finding_id": "TRV-S-0002",
+            "x_first_seen": "2026-11-27",
+            "x_verified": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/checkout-web",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "scripts/deploy.sh",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "aws-access-key-id",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 45,
+            "x_finding_id": "TRV-S-0003",
+            "x_first_seen": "2026-09-15",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/checkout-web",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "scripts/deploy.sh",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "generic-api-key",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 101,
+            "x_finding_id": "TRV-S-0004",
+            "x_first_seen": "2026-09-18",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/mobile-release-tools",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "config/test.env",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "aws-access-key-id",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 45,
+            "x_finding_id": "TRV-S-0005",
+            "x_first_seen": "2026-10-12",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/virtual-tours",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "config/test.env",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "slack-webhook-url",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 195,
+            "x_finding_id": "TRV-S-0006",
+            "x_first_seen": "2026-11-20",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/listing-events",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "scripts/deploy.sh",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "private-key",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 191,
+            "x_finding_id": "TRV-S-0007",
+            "x_first_seen": "2026-11-05",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/query-logs",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "scripts/deploy.sh",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "private-key",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 153,
+            "x_finding_id": "TRV-S-0008",
+            "x_first_seen": "2026-11-06",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "example-org/agent-portal",
+    "ArtifactType": "repository",
+    "Results": [
+      {
+        "Target": "scripts/deploy.sh",
+        "Class": "secret",
+        "Secrets": [
+          {
+            "RuleID": "slack-webhook-url",
+            "Category": "secret",
+            "Severity": "HIGH",
+            "Title": "Exposed secret",
+            "StartLine": 15,
+            "x_finding_id": "TRV-S-0009",
+            "x_first_seen": "2026-11-04",
+            "x_verified": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/edge-proxy",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/edge-proxy@sha256:c00b9c7d063d38f9"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/edge-proxy",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-16553",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 2.5
+              }
+            },
+            "x_finding_id": "TRV-I-0010",
+            "x_first_seen": "2026-06-30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/synonyms",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/synonyms@sha256:0bc7c4bf189645bd"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/synonyms",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14745",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 4.3
+              }
+            },
+            "x_finding_id": "TRV-I-0011",
+            "x_first_seen": "2026-10-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/bulk-edit",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/bulk-edit@sha256:35a58a399adce25d"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/bulk-edit",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14270",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 6.7
+              }
+            },
+            "x_finding_id": "TRV-I-0012",
+            "x_first_seen": "2026-11-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/agent-mobile-api",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/agent-mobile-api@sha256:17c022d10660ded4"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/agent-mobile-api",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-15773",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 7.2
+              }
+            },
+            "x_finding_id": "TRV-I-0013",
+            "x_first_seen": "2026-11-04"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/listing-web",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/listing-web@sha256:ce4ce7997c9629bd"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/listing-web",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13904",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 4.2
+              }
+            },
+            "x_finding_id": "TRV-I-0014",
+            "x_first_seen": "2026-10-07"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/payments-wallet",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/payments-wallet@sha256:7f0e43ef9b7793cb"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/payments-wallet",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13665",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 7.4
+              }
+            },
+            "x_finding_id": "TRV-I-0015",
+            "x_first_seen": "2026-10-29"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/cost-reports",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/cost-reports@sha256:eda9f490436ec798"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/cost-reports",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-16370",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 2.8
+              }
+            },
+            "x_finding_id": "TRV-I-0016",
+            "x_first_seen": "2026-10-20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/location-graph",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/location-graph@sha256:7566452ba5b68a2f"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/location-graph",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14670",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 2.3
+              }
+            },
+            "x_finding_id": "TRV-I-0017",
+            "x_first_seen": "2026-09-15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/lakehouse-jobs",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/lakehouse-jobs@sha256:02b18f12f0dc3dad"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/lakehouse-jobs",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13321",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 6.9
+              }
+            },
+            "x_finding_id": "TRV-I-0018",
+            "x_first_seen": "2026-08-13"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/payments-billing-api",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/payments-billing-api@sha256:189afd4f8906e4b3"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/payments-billing-api",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13644",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 1.9
+              }
+            },
+            "x_finding_id": "TRV-I-0019",
+            "x_first_seen": "2026-07-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/search-web",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/search-web@sha256:aafb14beaa5c4262"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/search-web",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14951",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 6.3
+              }
+            },
+            "x_finding_id": "TRV-I-0020",
+            "x_first_seen": "2026-09-08"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/search-web",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/search-web@sha256:aafb14beaa5c4262"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/search-web",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14951",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 6.3
+              }
+            },
+            "x_finding_id": "TRV-I-0021",
+            "x_first_seen": "2026-09-08"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/event-collector",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/event-collector@sha256:2125f22b79858ca8"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/event-collector",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-16217",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 7.5
+              }
+            },
+            "x_finding_id": "TRV-I-0022",
+            "x_first_seen": "2026-11-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/event-collector",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/event-collector@sha256:2125f22b79858ca8"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/event-collector",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-16217",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 7.5
+              }
+            },
+            "x_finding_id": "TRV-I-0023",
+            "x_first_seen": "2026-11-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/cost-reports",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/cost-reports@sha256:134ad7291ba0ce6d"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/cost-reports",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-16434",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 6.3
+              }
+            },
+            "x_finding_id": "TRV-I-0024",
+            "x_first_seen": "2026-10-05"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/dedupe-jobs",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/dedupe-jobs@sha256:67ca7e1ae64a930c"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/dedupe-jobs",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13807",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 5.3
+              }
+            },
+            "x_finding_id": "TRV-I-0025",
+            "x_first_seen": "2026-09-16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/query-logs",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/query-logs@sha256:49cdd6ee4f4bba99"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/query-logs",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14835",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 5.2
+              }
+            },
+            "x_finding_id": "TRV-I-0026",
+            "x_first_seen": "2026-09-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/bulk-edit",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/bulk-edit@sha256:9d13beba87431d72"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/bulk-edit",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14247",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 5.2
+              }
+            },
+            "x_finding_id": "TRV-I-0027",
+            "x_first_seen": "2026-09-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/bulk-edit",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/bulk-edit@sha256:9d13beba87431d72"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/bulk-edit",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-14247",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 5.2
+              }
+            },
+            "x_finding_id": "TRV-I-0028",
+            "x_first_seen": "2026-09-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/log-shipper",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/log-shipper@sha256:048dd3716f6c10ea"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/log-shipper",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-16443",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 4.6
+              }
+            },
+            "x_finding_id": "TRV-I-0029",
+            "x_first_seen": "2026-11-12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/payments-tax-engine",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/payments-tax-engine@sha256:2f120dc72def315c"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/payments-tax-engine",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13080",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 8.4
+              }
+            },
+            "x_finding_id": "TRV-I-0030",
+            "x_first_seen": "2026-08-17"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ArtifactName": "registry.example.com/payments-ledger",
+    "ArtifactType": "container_image",
+    "Metadata": {
+      "RepoDigests": [
+        "registry.example.com/payments-ledger@sha256:164effa1ceb08e48"
+      ]
+    },
+    "Results": [
+      {
+        "Target": "registry.example.com/payments-ledger",
+        "Class": "os-pkgs",
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2099-13636",
+            "PkgName": "libexample",
+            "Severity": "HIGH",
+            "CVSS": {
+              "nvd": {
+                "V3Score": 6.7
+              }
+            },
+            "x_finding_id": "TRV-I-0031",
+            "x_first_seen": "2026-09-05"
+          }
+        ]
+      }
+    ]
+  }
+]

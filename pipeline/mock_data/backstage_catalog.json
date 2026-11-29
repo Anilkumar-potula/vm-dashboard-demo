@@ -1,0 +1,2378 @@
+{
+  "items": [
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "pay",
+        "title": "Payments"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "lst",
+        "title": "Listings"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "srch",
+        "title": "Search and Discovery"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "mob",
+        "title": "Mobile"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "agt",
+        "title": "Agent Tools"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "data",
+        "title": "Data Platform"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Group",
+      "metadata": {
+        "name": "infra",
+        "title": "Infra Platform"
+      },
+      "spec": {
+        "type": "team"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-gateway",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-gateway",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://payments-gateway.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-ledger",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-ledger",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-refunds",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-refunds",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://payments-refunds.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-payouts",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-payouts",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-billing-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-billing-api",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-invoice-service",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-invoice-service",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://payments-invoice-service.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-fraud-rules",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-fraud-rules",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-card-vault",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-card-vault",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://payments-card-vault.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-wallet",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-wallet",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-settlement",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-settlement",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-pricing",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-pricing",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://payments-pricing.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-tax-engine",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-tax-engine",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "checkout-web",
+        "annotations": {
+          "github.com/project-slug": "example-org/checkout-web",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://checkout-web.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-subscriptions",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-subscriptions",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-recon-jobs",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-recon-jobs",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "payments-payment-links",
+        "annotations": {
+          "github.com/project-slug": "example-org/payments-payment-links",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://payments-payment-links.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-api",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://listing-api.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-web",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-web",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "media-upload",
+        "annotations": {
+          "github.com/project-slug": "example-org/media-upload",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://media-upload.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "image-resizer",
+        "annotations": {
+          "github.com/project-slug": "example-org/image-resizer",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "moderation",
+        "annotations": {
+          "github.com/project-slug": "example-org/moderation",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-import",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-import",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://listing-import.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "price-history",
+        "annotations": {
+          "github.com/project-slug": "example-org/price-history",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "floorplans",
+        "annotations": {
+          "github.com/project-slug": "example-org/floorplans",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://floorplans.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "project-pages",
+        "annotations": {
+          "github.com/project-slug": "example-org/project-pages",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "agent-feed",
+        "annotations": {
+          "github.com/project-slug": "example-org/agent-feed",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-events",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-events",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://listing-events.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "geo-tagging",
+        "annotations": {
+          "github.com/project-slug": "example-org/geo-tagging",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "translations",
+        "annotations": {
+          "github.com/project-slug": "example-org/translations",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://translations.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-admin",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-admin",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "dedupe-jobs",
+        "annotations": {
+          "github.com/project-slug": "example-org/dedupe-jobs",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "valuation-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/valuation-api",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://valuation-api.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "virtual-tours",
+        "annotations": {
+          "github.com/project-slug": "example-org/virtual-tours",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-sitemap",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-sitemap",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://listing-sitemap.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "bulk-edit",
+        "annotations": {
+          "github.com/project-slug": "example-org/bulk-edit",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "listing-alerts",
+        "annotations": {
+          "github.com/project-slug": "example-org/listing-alerts",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "search-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/search-api",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://search-api.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "search-web",
+        "annotations": {
+          "github.com/project-slug": "example-org/search-web",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "ranking",
+        "annotations": {
+          "github.com/project-slug": "example-org/ranking",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://ranking.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "autocomplete",
+        "annotations": {
+          "github.com/project-slug": "example-org/autocomplete",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "indexer",
+        "annotations": {
+          "github.com/project-slug": "example-org/indexer",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "recommendations",
+        "annotations": {
+          "github.com/project-slug": "example-org/recommendations",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://recommendations.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "saved-search",
+        "annotations": {
+          "github.com/project-slug": "example-org/saved-search",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "map-search",
+        "annotations": {
+          "github.com/project-slug": "example-org/map-search",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://map-search.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "query-logs",
+        "annotations": {
+          "github.com/project-slug": "example-org/query-logs",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "synonyms",
+        "annotations": {
+          "github.com/project-slug": "example-org/synonyms",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "search-gateway",
+        "annotations": {
+          "github.com/project-slug": "example-org/search-gateway",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://search-gateway.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "facets",
+        "annotations": {
+          "github.com/project-slug": "example-org/facets",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "related-listings",
+        "annotations": {
+          "github.com/project-slug": "example-org/related-listings",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://related-listings.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "location-graph",
+        "annotations": {
+          "github.com/project-slug": "example-org/location-graph",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "trending",
+        "annotations": {
+          "github.com/project-slug": "example-org/trending",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "seo-pages",
+        "annotations": {
+          "github.com/project-slug": "example-org/seo-pages",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://seo-pages.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "search-experiments",
+        "annotations": {
+          "github.com/project-slug": "example-org/search-experiments",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-app-config",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-app-config",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://mobile-app-config.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-ios-app",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-ios-app",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-android-app",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-android-app",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://mobile-android-app.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-push-service",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-push-service",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-deep-links",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-deep-links",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-app-bff",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-app-bff",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://mobile-app-bff.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-feature-flags",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-feature-flags",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-crash-relay",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-crash-relay",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://mobile-crash-relay.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-app-assets",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-app-assets",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-release-tools",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-release-tools",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-in-app-chat",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-in-app-chat",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://mobile-in-app-chat.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mobile-app-analytics",
+        "annotations": {
+          "github.com/project-slug": "example-org/mobile-app-analytics",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "crm-web",
+        "annotations": {
+          "github.com/project-slug": "example-org/crm-web",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://crm-web.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "crm-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/crm-api",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "lead-router",
+        "annotations": {
+          "github.com/project-slug": "example-org/lead-router",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://lead-router.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "agent-portal",
+        "annotations": {
+          "github.com/project-slug": "example-org/agent-portal",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "calendar-sync",
+        "annotations": {
+          "github.com/project-slug": "example-org/calendar-sync",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "messaging",
+        "annotations": {
+          "github.com/project-slug": "example-org/messaging",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://messaging.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "agent-billing",
+        "annotations": {
+          "github.com/project-slug": "example-org/agent-billing",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "reports-web",
+        "annotations": {
+          "github.com/project-slug": "example-org/reports-web",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://reports-web.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "lead-scoring",
+        "annotations": {
+          "github.com/project-slug": "example-org/lead-scoring",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "agent-onboarding",
+        "annotations": {
+          "github.com/project-slug": "example-org/agent-onboarding",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "contracts",
+        "annotations": {
+          "github.com/project-slug": "example-org/contracts",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://contracts.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "agent-mobile-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/agent-mobile-api",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "notifications",
+        "annotations": {
+          "github.com/project-slug": "example-org/notifications",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://notifications.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "agent-search",
+        "annotations": {
+          "github.com/project-slug": "example-org/agent-search",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "airflow-dags",
+        "annotations": {
+          "github.com/project-slug": "example-org/airflow-dags",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://airflow-dags.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "ingest-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/ingest-api",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "warehouse-models",
+        "annotations": {
+          "github.com/project-slug": "example-org/warehouse-models",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://warehouse-models.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "event-collector",
+        "annotations": {
+          "github.com/project-slug": "example-org/event-collector",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "stream-processor",
+        "annotations": {
+          "github.com/project-slug": "example-org/stream-processor",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "data-catalog",
+        "annotations": {
+          "github.com/project-slug": "example-org/data-catalog",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://data-catalog.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "ml-features",
+        "annotations": {
+          "github.com/project-slug": "example-org/ml-features",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "experiment-store",
+        "annotations": {
+          "github.com/project-slug": "example-org/experiment-store",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://experiment-store.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "export-jobs",
+        "annotations": {
+          "github.com/project-slug": "example-org/export-jobs",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "bi-connectors",
+        "annotations": {
+          "github.com/project-slug": "example-org/bi-connectors",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "schema-registry",
+        "annotations": {
+          "github.com/project-slug": "example-org/schema-registry",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://schema-registry.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "cdc-pipeline",
+        "annotations": {
+          "github.com/project-slug": "example-org/cdc-pipeline",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "data-quality",
+        "annotations": {
+          "github.com/project-slug": "example-org/data-quality",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://data-quality.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "lakehouse-jobs",
+        "annotations": {
+          "github.com/project-slug": "example-org/lakehouse-jobs",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "metrics-api",
+        "annotations": {
+          "github.com/project-slug": "example-org/metrics-api",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "terraform-modules",
+        "annotations": {
+          "github.com/project-slug": "example-org/terraform-modules",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://terraform-modules.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "k8s-manifests",
+        "annotations": {
+          "github.com/project-slug": "example-org/k8s-manifests",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "ci-runners",
+        "annotations": {
+          "github.com/project-slug": "example-org/ci-runners",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://ci-runners.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "base-images",
+        "annotations": {
+          "github.com/project-slug": "example-org/base-images",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "service-mesh",
+        "annotations": {
+          "github.com/project-slug": "example-org/service-mesh",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "dns-automation",
+        "annotations": {
+          "github.com/project-slug": "example-org/dns-automation",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://dns-automation.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "secrets-operator",
+        "annotations": {
+          "github.com/project-slug": "example-org/secrets-operator",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "observability",
+        "annotations": {
+          "github.com/project-slug": "example-org/observability",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://observability.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "log-shipper",
+        "annotations": {
+          "github.com/project-slug": "example-org/log-shipper",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "cost-reports",
+        "annotations": {
+          "github.com/project-slug": "example-org/cost-reports",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "backup-jobs",
+        "annotations": {
+          "github.com/project-slug": "example-org/backup-jobs",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://backup-jobs.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "edge-proxy",
+        "annotations": {
+          "github.com/project-slug": "example-org/edge-proxy",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "auth-gateway",
+        "annotations": {
+          "github.com/project-slug": "example-org/auth-gateway",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://auth-gateway.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "platform-cli",
+        "annotations": {
+          "github.com/project-slug": "example-org/platform-cli",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "golden-paths",
+        "annotations": {
+          "github.com/project-slug": "example-org/golden-paths",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "status-page",
+        "annotations": {
+          "github.com/project-slug": "example-org/status-page",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://status-page.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "production",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "legacy-reporting-tool",
+        "annotations": {
+          "github.com/project-slug": "example-org/legacy-reporting-tool",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://legacy-reporting-tool.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "old-agent-widget",
+        "annotations": {
+          "github.com/project-slug": "example-org/old-agent-widget",
+          "example.com/exposure": "internet",
+          "example.com/url": "https://old-agent-widget.example.com"
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "promo-microsite-2023",
+        "annotations": {
+          "github.com/project-slug": "example-org/promo-microsite-2023",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "hackathon-chatbot",
+        "annotations": {
+          "github.com/project-slug": "example-org/hackathon-chatbot",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "migration-scripts",
+        "annotations": {
+          "github.com/project-slug": "example-org/migration-scripts",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "test-harness-v1",
+        "annotations": {
+          "github.com/project-slug": "example-org/test-harness-v1",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Component",
+      "metadata": {
+        "name": "mailer-legacy",
+        "annotations": {
+          "github.com/project-slug": "example-org/mailer-legacy",
+          "example.com/exposure": "internal",
+          "example.com/url": ""
+        }
+      },
+      "spec": {
+        "type": "service",
+        "lifecycle": "deprecated"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-01",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000001",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-01",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000011",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-02",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000002",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-02",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000012",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-04",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000004",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-04",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000014",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-05",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000005",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-05",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000015",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-06",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000006",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-06",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000016",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-07",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000007",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-07",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000017",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-prod-03",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000003",
+          "example.com/exposure": "internet"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "aws-account-staging-03",
+        "annotations": {
+          "aws.amazon.com/account-id": "000000000013",
+          "example.com/exposure": "internal"
+        }
+      },
+      "spec": {
+        "type": "aws-account",
+        "owner": "group:infra"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-pay",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "pay-ws-010,pay-ws-152,pay-ws-067,pay-ws-078,pay-ws-139,pay-ws-038,pay-ws-043,pay-ws-073,pay-ws-101,pay-ws-061,pay-ws-069,pay-ws-023"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:pay"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-lst",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "lst-ws-042,lst-ws-119,lst-ws-009,lst-ws-191,lst-ws-053,lst-ws-011,lst-ws-150,lst-ws-190,lst-ws-167,lst-ws-126,lst-ws-039,lst-ws-184"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:lst"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-srch",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "srch-ws-183,srch-ws-008,srch-ws-014,srch-ws-115,srch-ws-133,srch-ws-148,srch-ws-189,srch-ws-166,srch-ws-174,srch-ws-140,srch-ws-192,srch-ws-071"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:srch"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-mob",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "mob-ws-122,mob-ws-179,mob-ws-009,mob-ws-135,mob-ws-062,mob-ws-131,mob-ws-044,mob-ws-099,mob-ws-065,mob-ws-040,mob-ws-071,mob-ws-184"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:mob"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-agt",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "agt-ws-105,agt-ws-131,agt-ws-036,agt-ws-118,agt-ws-161,agt-ws-061,agt-ws-073,agt-ws-198,agt-ws-135,agt-ws-028,agt-ws-171,agt-ws-181"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:agt"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-data",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "data-ws-173,data-ws-069,data-ws-025,data-ws-036,data-ws-081,data-ws-174,data-ws-021,data-ws-125,data-ws-044,data-ws-148,data-ws-022,data-ws-019"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:data"
+      }
+    },
+    {
+      "apiVersion": "backstage.io/v1alpha1",
+      "kind": "Resource",
+      "metadata": {
+        "name": "endpoints-infra",
+        "annotations": {
+          "example.com/exposure": "internal",
+          "example.com/hosts": "infra-ws-007,infra-ws-172,infra-ws-154,infra-ws-180,infra-ws-011,infra-ws-076,infra-ws-057,infra-ws-072,infra-ws-085,infra-ws-114,infra-ws-160,infra-ws-065"
+        }
+      },
+      "spec": {
+        "type": "endpoint-group",
+        "owner": "group:infra"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-11-20",
+  "org": {
+    "open_p0": 24,
+    "p0_closed_within_sla_pct": 76,
+    "p1_closed_within_sla_pct": 71,
+    "past_sla": 171,
+    "repos_with_owner_pct": 91,
+    "hardened_images": {
+      "migrated": 41,
+      "total": 120
+    }
+  },
+  "teams": {
+    "Payments": {
+      "past_sla": 33
+    },
+    "Listings": {
+      "past_sla": 38
+    },
+    "Search and Discovery": {
+      "past_sla": 28
+    },
+    "Mobile": {
+      "past_sla": 19
+    },
+    "Agent Tools": {
+      "past_sla": 18
+    },
+    "Data Platform": {
+      "past_sla": 19
+    },
+    "Infra Platform": {
+      "past_sla": 16
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "title": "MOCK Known Exploited Vulnerabilities Catalog",
+  "catalogVersion": "2026.11.27",
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2099-01011",
+      "vendorProject": "Example",
+      "product": "org.example:json-core",
+      "dateAdded": "2026-11-12",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01038",
+      "vendorProject": "Example",
+      "product": "org.example:xml-parser",
+      "dateAdded": "2026-11-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01058",
+      "vendorProject": "Example",
+      "product": "org.example:json-core",
+      "dateAdded": "2026-11-08",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01077",
+      "vendorProject": "Example",
+      "product": "base image package",
+      "dateAdded": "2026-11-26",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01094",
+      "vendorProject": "Example",
+      "product": "base image package",
+      "dateAdded": "2026-11-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01109",
+      "vendorProject": "Example",
+      "product": "github.com/example/jwt",
+      "dateAdded": "2026-11-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01117",
+      "vendorProject": "Example",
+      "product": "example-http-client",
+      "dateAdded": "2026-11-26",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01136",
+      "vendorProject": "Example",
+      "product": "org.example:xml-parser",
+      "dateAdded": "2026-11-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01156",
+      "vendorProject": "Example",
+      "product": "yamlish",
+      "dateAdded": "2026-11-21",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-01169",
+      "vendorProject": "Example",
+      "product": "base image package",
+      "dateAdded": "2026-11-21",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17069",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-12-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17089",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-11-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17105",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-04-11",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17134",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-04-05",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17141",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-01-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17149",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-03-03",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17164",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-05-12",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17196",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-03-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17232",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-07-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17262",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-01-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17276",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-10-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17294",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-01-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17327",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-06-05",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17331",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-10-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17341",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-09-04",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17346",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17355",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-04-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17373",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-02-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17387",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-02-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17396",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-11-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17408",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-10-06",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17411",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-10-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17424",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-06-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17435",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-11-24",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17443",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-04-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17456",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-11-14",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17471",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-06-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17496",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-11-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17530",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-05-25",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17546",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-11-27",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17575",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-08-07",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17597",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-02-15",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17607",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-04-21",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17637",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-05-24",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17663",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-06-02",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17672",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-10-08",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17699",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-12-20",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17718",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-01-13",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17749",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2025-10-24",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2099-17758",
+      "vendorProject": "Example",
+      "product": "unrelated",
+      "dateAdded": "2026-08-02",
+      "knownRansomwareCampaignUse": "Unknown"
+    }
+  ]
+}

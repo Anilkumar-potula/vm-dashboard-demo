@@ -1,0 +1,593 @@
+key,finding_fingerprint,team,status,updated
+SEC-4000,dependabot:payments-gateway#1,Payments,In Review,2026-11-23
+SEC-4001,dependabot:payments-pricing#2,Payments,To Do,2026-11-17
+SEC-4002,dependabot:payments-invoice-service#3,Payments,In Review,2026-11-18
+SEC-4003,cnapp:CN-00001,Payments,To Do,2026-11-18
+SEC-4004,vapt:VAPT-26-001,Payments,In Review,2026-11-21
+SEC-4005,sonarqube:AZ000001,Listings,To Do,2026-11-24
+SEC-4006,cnapp:CN-00002,Listings,In Progress,2026-11-17
+SEC-4007,securityhub:mock-00001,Listings,In Progress,2026-11-21
+SEC-4008,securityhub:mock-00002,Listings,In Progress,2026-11-17
+SEC-4009,dependabot:search-api#4,Search and Discovery,To Do,2026-11-27
+SEC-4010,dependabot:recommendations#5,Search and Discovery,In Progress,2026-11-22
+SEC-4011,trivy:TRV-S-0001,Search and Discovery,To Do,2026-11-23
+SEC-4012,dependabot:mobile-in-app-chat#6,Mobile,To Do,2026-11-22
+SEC-4013,trivy:TRV-S-0002,Mobile,In Review,2026-11-27
+SEC-4014,dependabot:crm-web#7,Agent Tools,To Do,2026-11-21
+SEC-4015,sonarqube:AZ000002,Agent Tools,In Review,2026-11-19
+SEC-4016,acunetix:ACX-00001,Data Platform,In Review,2026-11-26
+SEC-4017,cnapp:CN-00003,Infra Platform,In Progress,2026-11-19
+SEC-4018,dependabot:payments-fraud-rules#8,Payments,In Progress,2026-11-22
+SEC-4021,dependabot:payments-tax-engine#11,Payments,In Review,2026-11-26
+SEC-4024,dependabot:payments-payouts#14,Payments,In Review,2026-11-25
+SEC-4026,dependabot:payments-tax-engine#16,Payments,In Review,2026-11-20
+SEC-4027,dependabot:payments-recon-jobs#17,Payments,To Do,2026-11-27
+SEC-4028,dependabot:payments-payouts#18,Payments,To Do,2026-11-24
+SEC-4030,dependabot:bulk-edit#20,Listings,To Do,2026-11-21
+SEC-4032,dependabot:geo-tagging#22,Listings,To Do,2026-11-22
+SEC-4033,dependabot:project-pages#23,Listings,To Do,2026-11-26
+SEC-4034,dependabot:dedupe-jobs#24,Listings,In Review,2026-11-19
+SEC-4035,dependabot:listing-web#25,Listings,In Review,2026-11-23
+SEC-4037,dependabot:bulk-edit#27,Listings,To Do,2026-11-26
+SEC-4038,dependabot:virtual-tours#28,Listings,In Progress,2026-11-18
+SEC-4041,dependabot:agent-feed#31,Listings,To Do,2026-11-25
+SEC-4042,dependabot:moderation#32,Listings,In Progress,2026-11-26
+SEC-4044,dependabot:indexer#34,Search and Discovery,To Do,2026-11-22
+SEC-4047,dependabot:facets#37,Search and Discovery,In Review,2026-11-18
+SEC-4048,dependabot:search-experiments#38,Search and Discovery,In Review,2026-11-27
+SEC-4049,dependabot:synonyms#39,Search and Discovery,To Do,2026-11-27
+SEC-4051,dependabot:mobile-ios-app#41,Mobile,In Review,2026-11-27
+SEC-4052,dependabot:mobile-ios-app#42,Mobile,In Review,2026-11-27
+SEC-4053,dependabot:mobile-feature-flags#43,Mobile,To Do,2026-11-26
+SEC-4054,dependabot:mobile-push-service#44,Mobile,In Review,2026-11-27
+SEC-4056,dependabot:mobile-ios-app#46,Mobile,To Do,2026-11-25
+SEC-4057,dependabot:mobile-app-assets#47,Mobile,To Do,2026-11-23
+SEC-4062,dependabot:crm-api#52,Agent Tools,In Progress,2026-11-20
+SEC-4064,dependabot:agent-portal#54,Agent Tools,In Progress,2026-11-25
+SEC-4065,dependabot:agent-billing#55,Agent Tools,To Do,2026-11-19
+SEC-4067,dependabot:cdc-pipeline#57,Data Platform,In Progress,2026-11-25
+SEC-4070,dependabot:export-jobs#60,Data Platform,In Progress,2026-11-17
+SEC-4071,dependabot:ingest-api#61,Data Platform,To Do,2026-11-24
+SEC-4074,dependabot:edge-proxy#64,Infra Platform,In Review,2026-11-25
+SEC-4076,dependabot:cost-reports#66,Infra Platform,In Review,2026-11-19
+SEC-4080,dependabot:payments-subscriptions#70,Payments,In Progress,2026-11-20
+SEC-4083,dependabot:payments-tax-engine#73,Payments,In Progress,2026-11-26
+SEC-4084,dependabot:payments-recon-jobs#74,Payments,To Do,2026-11-27
+SEC-4085,dependabot:payments-recon-jobs#75,Payments,In Progress,2026-11-25
+SEC-4088,dependabot:payments-ledger#78,Payments,To Do,2026-11-24
+SEC-4090,dependabot:payments-ledger#80,Payments,In Progress,2026-11-18
+SEC-4092,dependabot:payments-recon-jobs#82,Payments,In Progress,2026-11-18
+SEC-4093,dependabot:payments-settlement#83,Payments,In Review,2026-11-20
+SEC-4095,dependabot:payments-wallet#85,Payments,In Progress,2026-11-27
+SEC-4098,dependabot:payments-tax-engine#88,Payments,To Do,2026-11-17
+SEC-4100,dependabot:payments-fraud-rules#90,Payments,In Review,2026-11-18
+SEC-4103,dependabot:payments-fraud-rules#93,Payments,To Do,2026-11-17
+SEC-4104,dependabot:payments-ledger#94,Payments,In Progress,2026-11-20
+SEC-4111,dependabot:payments-settlement#101,Payments,In Review,2026-11-24
+SEC-4112,dependabot:payments-wallet#102,Payments,In Progress,2026-11-18
+SEC-4113,dependabot:payments-billing-api#103,Payments,To Do,2026-11-18
+SEC-4114,dependabot:payments-subscriptions#104,Payments,In Review,2026-11-19
+SEC-4115,dependabot:payments-ledger#105,Payments,To Do,2026-11-18
+SEC-4122,dependabot:payments-ledger#112,Payments,To Do,2026-11-19
+SEC-4127,dependabot:payments-fraud-rules#117,Payments,To Do,2026-11-24
+SEC-4130,dependabot:payments-wallet#120,Payments,To Do,2026-11-19
+SEC-4131,dependabot:payments-wallet#121,Payments,To Do,2026-11-23
+SEC-4135,dependabot:payments-subscriptions#125,Payments,In Progress,2026-11-21
+SEC-4136,dependabot:payments-settlement#126,Payments,In Progress,2026-11-26
+SEC-4138,dependabot:payments-recon-jobs#128,Payments,To Do,2026-11-27
+SEC-4140,dependabot:payments-recon-jobs#130,Payments,To Do,2026-11-27
+SEC-4143,dependabot:payments-settlement#133,Payments,In Progress,2026-11-22
+SEC-4147,dependabot:payments-subscriptions#137,Payments,In Review,2026-11-21
+SEC-4149,dependabot:payments-recon-jobs#139,Payments,In Progress,2026-11-21
+SEC-4150,dependabot:payments-ledger#140,Payments,In Progress,2026-11-18
+SEC-4151,dependabot:payments-billing-api#141,Payments,In Progress,2026-11-18
+SEC-4152,dependabot:payments-settlement#142,Payments,In Review,2026-11-19
+SEC-4154,dependabot:payments-ledger#144,Payments,In Review,2026-11-22
+SEC-4157,dependabot:payments-fraud-rules#147,Payments,In Progress,2026-11-24
+SEC-4159,dependabot:payments-recon-jobs#149,Payments,In Progress,2026-11-27
+SEC-4160,dependabot:payments-billing-api#150,Payments,In Review,2026-11-27
+SEC-4161,dependabot:payments-recon-jobs#151,Payments,In Review,2026-11-26
+SEC-4171,dependabot:payments-billing-api#161,Payments,In Progress,2026-11-24
+SEC-4176,dependabot:payments-tax-engine#166,Payments,In Progress,2026-11-17
+SEC-4179,dependabot:payments-fraud-rules#169,Payments,In Progress,2026-11-17
+SEC-4182,dependabot:payments-billing-api#172,Payments,In Progress,2026-11-18
+SEC-4183,dependabot:payments-recon-jobs#173,Payments,In Progress,2026-11-20
+SEC-4184,dependabot:price-history#174,Listings,In Review,2026-11-21
+SEC-4185,dependabot:bulk-edit#175,Listings,To Do,2026-11-27
+SEC-4187,dependabot:price-history#177,Listings,In Review,2026-11-23
+SEC-4188,dependabot:agent-feed#178,Listings,In Progress,2026-11-20
+SEC-4191,dependabot:price-history#181,Listings,In Review,2026-11-24
+SEC-4192,dependabot:image-resizer#182,Listings,To Do,2026-11-24
+SEC-4194,dependabot:price-history#184,Listings,To Do,2026-11-18
+SEC-4198,dependabot:bulk-edit#188,Listings,In Progress,2026-11-21
+SEC-4199,dependabot:image-resizer#189,Listings,In Progress,2026-11-19
+SEC-4201,dependabot:virtual-tours#191,Listings,To Do,2026-11-21
+SEC-4204,dependabot:agent-feed#194,Listings,To Do,2026-11-23
+SEC-4205,dependabot:bulk-edit#195,Listings,In Review,2026-11-17
+SEC-4208,dependabot:geo-tagging#198,Listings,In Progress,2026-11-20
+SEC-4209,dependabot:project-pages#199,Listings,To Do,2026-11-17
+SEC-4210,dependabot:geo-tagging#200,Listings,In Review,2026-11-18
+SEC-4215,dependabot:moderation#205,Listings,In Review,2026-11-18
+SEC-4216,dependabot:agent-feed#206,Listings,In Review,2026-11-17
+SEC-4217,dependabot:image-resizer#207,Listings,In Progress,2026-11-21
+SEC-4219,dependabot:bulk-edit#209,Listings,To Do,2026-11-27
+SEC-4220,dependabot:project-pages#210,Listings,In Review,2026-11-17
+SEC-4221,dependabot:image-resizer#211,Listings,In Review,2026-11-19
+SEC-4223,dependabot:bulk-edit#213,Listings,To Do,2026-11-23
+SEC-4226,dependabot:listing-alerts#216,Listings,To Do,2026-11-21
+SEC-4228,dependabot:image-resizer#218,Listings,To Do,2026-11-22
+SEC-4229,dependabot:listing-alerts#219,Listings,To Do,2026-11-24
+SEC-4232,dependabot:image-resizer#222,Listings,In Review,2026-11-17
+SEC-4234,dependabot:virtual-tours#224,Listings,In Review,2026-11-25
+SEC-4236,dependabot:listing-web#226,Listings,To Do,2026-11-19
+SEC-4238,dependabot:virtual-tours#228,Listings,In Review,2026-11-23
+SEC-4239,dependabot:price-history#229,Listings,To Do,2026-11-23
+SEC-4242,dependabot:project-pages#232,Listings,In Progress,2026-11-25
+SEC-4245,dependabot:listing-web#235,Listings,To Do,2026-11-20
+SEC-4246,dependabot:image-resizer#236,Listings,In Review,2026-11-25
+SEC-4247,dependabot:geo-tagging#237,Listings,In Progress,2026-11-20
+SEC-4252,dependabot:dedupe-jobs#242,Listings,In Review,2026-11-20
+SEC-4254,dependabot:listing-web#244,Listings,In Progress,2026-11-17
+SEC-4255,dependabot:dedupe-jobs#245,Listings,To Do,2026-11-17
+SEC-4257,dependabot:price-history#247,Listings,In Review,2026-11-21
+SEC-4259,dependabot:price-history#249,Listings,To Do,2026-11-24
+SEC-4260,dependabot:listing-admin#250,Listings,To Do,2026-11-25
+SEC-4261,dependabot:listing-alerts#251,Listings,In Progress,2026-11-22
+SEC-4263,dependabot:dedupe-jobs#253,Listings,To Do,2026-11-21
+SEC-4267,dependabot:price-history#257,Listings,In Review,2026-11-27
+SEC-4268,dependabot:geo-tagging#258,Listings,To Do,2026-11-26
+SEC-4269,dependabot:agent-feed#259,Listings,In Progress,2026-11-26
+SEC-4270,dependabot:listing-alerts#260,Listings,To Do,2026-11-17
+SEC-4271,dependabot:listing-web#261,Listings,In Review,2026-11-24
+SEC-4272,dependabot:virtual-tours#262,Listings,To Do,2026-11-17
+SEC-4273,dependabot:virtual-tours#263,Listings,In Progress,2026-11-27
+SEC-4274,dependabot:price-history#264,Listings,To Do,2026-11-24
+SEC-4275,dependabot:geo-tagging#265,Listings,In Progress,2026-11-26
+SEC-4277,dependabot:listing-web#267,Listings,In Progress,2026-11-18
+SEC-4278,dependabot:moderation#268,Listings,To Do,2026-11-25
+SEC-4279,dependabot:agent-feed#269,Listings,In Review,2026-11-22
+SEC-4281,dependabot:price-history#271,Listings,In Review,2026-11-22
+SEC-4282,dependabot:listing-admin#272,Listings,To Do,2026-11-25
+SEC-4283,dependabot:project-pages#273,Listings,In Progress,2026-11-23
+SEC-4284,dependabot:bulk-edit#274,Listings,To Do,2026-11-25
+SEC-4286,dependabot:moderation#276,Listings,To Do,2026-11-18
+SEC-4288,dependabot:geo-tagging#278,Listings,In Review,2026-11-23
+SEC-4289,dependabot:bulk-edit#279,Listings,In Progress,2026-11-21
+SEC-4292,dependabot:listing-web#282,Listings,In Progress,2026-11-23
+SEC-4293,dependabot:agent-feed#283,Listings,In Review,2026-11-19
+SEC-4295,dependabot:moderation#285,Listings,To Do,2026-11-24
+SEC-4300,dependabot:indexer#290,Search and Discovery,In Review,2026-11-17
+SEC-4302,dependabot:query-logs#292,Search and Discovery,In Progress,2026-11-27
+SEC-4303,dependabot:search-web#293,Search and Discovery,In Review,2026-11-23
+SEC-4304,dependabot:synonyms#294,Search and Discovery,In Progress,2026-11-25
+SEC-4306,dependabot:saved-search#296,Search and Discovery,To Do,2026-11-22
+SEC-4307,dependabot:indexer#297,Search and Discovery,To Do,2026-11-20
+SEC-4311,dependabot:search-experiments#301,Search and Discovery,In Review,2026-11-26
+SEC-4314,dependabot:trending#304,Search and Discovery,To Do,2026-11-22
+SEC-4315,dependabot:search-experiments#305,Search and Discovery,In Review,2026-11-25
+SEC-4317,dependabot:autocomplete#307,Search and Discovery,In Progress,2026-11-25
+SEC-4320,dependabot:saved-search#310,Search and Discovery,In Review,2026-11-19
+SEC-4322,dependabot:facets#312,Search and Discovery,In Progress,2026-11-26
+SEC-4324,dependabot:location-graph#314,Search and Discovery,In Review,2026-11-17
+SEC-4328,dependabot:location-graph#318,Search and Discovery,To Do,2026-11-19
+SEC-4330,dependabot:synonyms#320,Search and Discovery,To Do,2026-11-18
+SEC-4333,dependabot:search-web#323,Search and Discovery,In Review,2026-11-22
+SEC-4335,dependabot:indexer#325,Search and Discovery,In Review,2026-11-25
+SEC-4338,dependabot:search-web#328,Search and Discovery,In Review,2026-11-25
+SEC-4344,dependabot:autocomplete#334,Search and Discovery,In Review,2026-11-21
+SEC-4346,dependabot:trending#336,Search and Discovery,In Progress,2026-11-17
+SEC-4349,dependabot:search-web#339,Search and Discovery,In Review,2026-11-18
+SEC-4351,dependabot:trending#341,Search and Discovery,To Do,2026-11-18
+SEC-4355,dependabot:facets#345,Search and Discovery,To Do,2026-11-23
+SEC-4357,dependabot:facets#347,Search and Discovery,In Review,2026-11-21
+SEC-4358,dependabot:query-logs#348,Search and Discovery,In Review,2026-11-23
+SEC-4359,dependabot:facets#349,Search and Discovery,In Progress,2026-11-17
+SEC-4360,dependabot:synonyms#350,Search and Discovery,To Do,2026-11-26
+SEC-4361,dependabot:search-experiments#351,Search and Discovery,To Do,2026-11-27
+SEC-4362,dependabot:search-experiments#352,Search and Discovery,In Review,2026-11-18
+SEC-4364,dependabot:facets#354,Search and Discovery,In Progress,2026-11-17
+SEC-4365,dependabot:indexer#355,Search and Discovery,In Review,2026-11-25
+SEC-4370,dependabot:autocomplete#360,Search and Discovery,To Do,2026-11-19
+SEC-4371,dependabot:search-experiments#361,Search and Discovery,In Review,2026-11-17
+SEC-4373,dependabot:query-logs#363,Search and Discovery,To Do,2026-11-21
+SEC-4375,dependabot:indexer#365,Search and Discovery,In Review,2026-11-25
+SEC-4376,dependabot:trending#366,Search and Discovery,To Do,2026-11-19
+SEC-4383,dependabot:search-experiments#373,Search and Discovery,In Progress,2026-11-25
+SEC-4384,dependabot:trending#374,Search and Discovery,In Progress,2026-11-24
+SEC-4388,dependabot:mobile-deep-links#378,Mobile,To Do,2026-11-22
+SEC-4389,dependabot:mobile-feature-flags#379,Mobile,To Do,2026-11-18
+SEC-4390,dependabot:mobile-release-tools#380,Mobile,In Progress,2026-11-20
+SEC-4394,dependabot:mobile-release-tools#384,Mobile,In Progress,2026-11-18
+SEC-4395,dependabot:mobile-release-tools#385,Mobile,To Do,2026-11-18
+SEC-4399,dependabot:mobile-push-service#389,Mobile,In Progress,2026-11-27
+SEC-4400,dependabot:mobile-ios-app#390,Mobile,In Review,2026-11-19
+SEC-4401,dependabot:mobile-feature-flags#391,Mobile,In Review,2026-11-22
+SEC-4402,dependabot:mobile-push-service#392,Mobile,In Review,2026-11-24
+SEC-4404,dependabot:mobile-feature-flags#394,Mobile,In Review,2026-11-22
+SEC-4405,dependabot:mobile-push-service#395,Mobile,In Review,2026-11-17
+SEC-4406,dependabot:mobile-app-analytics#396,Mobile,In Review,2026-11-25
+SEC-4407,dependabot:mobile-push-service#397,Mobile,In Progress,2026-11-19
+SEC-4408,dependabot:mobile-feature-flags#398,Mobile,To Do,2026-11-19
+SEC-4412,dependabot:mobile-app-assets#402,Mobile,To Do,2026-11-24
+SEC-4418,dependabot:mobile-app-analytics#408,Mobile,In Progress,2026-11-26
+SEC-4424,dependabot:mobile-ios-app#414,Mobile,To Do,2026-11-26
+SEC-4425,dependabot:mobile-push-service#415,Mobile,In Progress,2026-11-22
+SEC-4426,dependabot:mobile-app-assets#416,Mobile,To Do,2026-11-19
+SEC-4427,dependabot:mobile-release-tools#417,Mobile,In Review,2026-11-26
+SEC-4428,dependabot:mobile-release-tools#418,Mobile,In Review,2026-11-23
+SEC-4429,dependabot:mobile-feature-flags#419,Mobile,To Do,2026-11-27
+SEC-4431,dependabot:mobile-app-assets#421,Mobile,Done,2026-11-20
+SEC-4432,dependabot:mobile-release-tools#422,Mobile,To Do,2026-11-18
+SEC-4436,dependabot:mobile-deep-links#426,Mobile,To Do,2026-11-17
+SEC-4437,dependabot:mobile-feature-flags#427,Mobile,In Progress,2026-11-21
+SEC-4440,dependabot:mobile-app-assets#430,Mobile,In Review,2026-11-22
+SEC-4441,dependabot:mobile-release-tools#431,Mobile,To Do,2026-11-23
+SEC-4444,dependabot:mobile-release-tools#434,Mobile,In Progress,2026-11-23
+SEC-4446,dependabot:mobile-release-tools#436,Mobile,In Review,2026-11-21
+SEC-4447,dependabot:mobile-app-assets#437,Mobile,In Progress,2026-11-27
+SEC-4448,dependabot:agent-mobile-api#438,Agent Tools,To Do,2026-11-24
+SEC-4454,dependabot:lead-scoring#444,Agent Tools,To Do,2026-11-27
+SEC-4457,dependabot:crm-api#447,Agent Tools,In Review,2026-11-26
+SEC-4458,dependabot:agent-portal#448,Agent Tools,In Progress,2026-11-19
+SEC-4462,dependabot:agent-billing#452,Agent Tools,In Review,2026-11-18
+SEC-4463,dependabot:agent-onboarding#453,Agent Tools,In Review,2026-11-17
+SEC-4464,dependabot:crm-api#454,Agent Tools,To Do,2026-11-20
+SEC-4468,dependabot:agent-portal#458,Agent Tools,To Do,2026-11-22
+SEC-4469,dependabot:crm-api#459,Agent Tools,To Do,2026-11-18
+SEC-4470,dependabot:agent-billing#460,Agent Tools,In Review,2026-11-26
+SEC-4474,dependabot:agent-portal#464,Agent Tools,To Do,2026-11-24
+SEC-4476,dependabot:crm-api#466,Agent Tools,To Do,2026-11-26
+SEC-4477,dependabot:agent-billing#467,Agent Tools,In Progress,2026-11-22
+SEC-4478,dependabot:calendar-sync#468,Agent Tools,In Review,2026-11-25
+SEC-4482,dependabot:agent-search#472,Agent Tools,In Progress,2026-11-19
+SEC-4483,dependabot:agent-mobile-api#473,Agent Tools,In Review,2026-11-19
+SEC-4485,dependabot:lead-scoring#475,Agent Tools,In Review,2026-11-18
+SEC-4486,dependabot:lead-scoring#476,Agent Tools,In Review,2026-11-21
+SEC-4489,dependabot:agent-portal#479,Agent Tools,In Progress,2026-11-19
+SEC-4493,dependabot:agent-mobile-api#483,Agent Tools,To Do,2026-11-19
+SEC-4497,dependabot:lead-scoring#487,Agent Tools,In Review,2026-11-21
+SEC-4498,dependabot:crm-api#488,Agent Tools,In Review,2026-11-22
+SEC-4499,dependabot:agent-onboarding#489,Agent Tools,In Review,2026-11-25
+SEC-4500,dependabot:lead-scoring#490,Agent Tools,In Progress,2026-11-22
+SEC-4501,dependabot:agent-portal#491,Agent Tools,To Do,2026-11-21
+SEC-4505,dependabot:crm-api#495,Agent Tools,In Progress,2026-11-22
+SEC-4507,dependabot:lakehouse-jobs#497,Data Platform,In Progress,2026-11-19
+SEC-4508,dependabot:ingest-api#498,Data Platform,In Review,2026-11-24
+SEC-4510,dependabot:event-collector#500,Data Platform,In Progress,2026-11-23
+SEC-4511,dependabot:bi-connectors#501,Data Platform,In Review,2026-11-26
+SEC-4515,dependabot:lakehouse-jobs#505,Data Platform,In Review,2026-11-17
+SEC-4517,dependabot:bi-connectors#507,Data Platform,In Review,2026-11-18
+SEC-4519,dependabot:export-jobs#509,Data Platform,To Do,2026-11-20
+SEC-4521,dependabot:cdc-pipeline#511,Data Platform,In Progress,2026-11-19
+SEC-4526,dependabot:export-jobs#516,Data Platform,To Do,2026-11-23
+SEC-4528,dependabot:metrics-api#518,Data Platform,In Progress,2026-11-26
+SEC-4536,dependabot:stream-processor#526,Data Platform,In Review,2026-11-25
+SEC-4537,dependabot:export-jobs#527,Data Platform,In Progress,2026-11-24
+SEC-4545,dependabot:stream-processor#535,Data Platform,To Do,2026-11-20
+SEC-4546,dependabot:ingest-api#536,Data Platform,In Progress,2026-11-18
+SEC-4547,dependabot:bi-connectors#537,Data Platform,In Review,2026-11-24
+SEC-4549,dependabot:export-jobs#539,Data Platform,In Progress,2026-11-21
+SEC-4553,dependabot:bi-connectors#543,Data Platform,In Progress,2026-11-18
+SEC-4554,dependabot:ingest-api#544,Data Platform,In Review,2026-11-18
+SEC-4560,dependabot:event-collector#550,Data Platform,In Review,2026-11-19
+SEC-4561,dependabot:event-collector#551,Data Platform,In Review,2026-11-19
+SEC-4567,dependabot:log-shipper#557,Infra Platform,To Do,2026-11-20
+SEC-4570,dependabot:edge-proxy#560,Infra Platform,In Progress,2026-11-18
+SEC-4573,dependabot:golden-paths#563,Infra Platform,To Do,2026-11-22
+SEC-4575,dependabot:golden-paths#565,Infra Platform,To Do,2026-11-23
+SEC-4577,dependabot:service-mesh#567,Infra Platform,In Review,2026-11-18
+SEC-4581,dependabot:k8s-manifests#571,Infra Platform,In Review,2026-11-17
+SEC-4586,dependabot:k8s-manifests#576,Infra Platform,In Progress,2026-11-20
+SEC-4588,dependabot:cost-reports#578,Infra Platform,In Review,2026-11-26
+SEC-4592,dependabot:golden-paths#582,Infra Platform,To Do,2026-11-23
+SEC-4597,dependabot:log-shipper#587,Infra Platform,In Review,2026-11-19
+SEC-4598,dependabot:secrets-operator#588,Infra Platform,In Review,2026-11-23
+SEC-4599,dependabot:secrets-operator#589,Infra Platform,In Review,2026-11-25
+SEC-4603,dependabot:platform-cli#593,Infra Platform,In Review,2026-11-22
+SEC-4604,dependabot:golden-paths#594,Infra Platform,To Do,2026-11-22
+SEC-4605,dependabot:secrets-operator#595,Infra Platform,To Do,2026-11-26
+SEC-4611,sonarqube:AZ000003,Payments,In Progress,2026-11-24
+SEC-4614,sonarqube:AZ000006,Payments,In Review,2026-11-19
+SEC-4619,sonarqube:AZ000011,Listings,In Review,2026-11-24
+SEC-4620,sonarqube:AZ000012,Listings,To Do,2026-11-20
+SEC-4623,sonarqube:AZ000015,Search and Discovery,In Progress,2026-11-18
+SEC-4624,sonarqube:AZ000016,Search and Discovery,To Do,2026-11-20
+SEC-4627,sonarqube:AZ000019,Mobile,In Review,2026-11-25
+SEC-4628,sonarqube:AZ000020,Agent Tools,To Do,2026-11-23
+SEC-4631,sonarqube:AZ000023,Infra Platform,Done,2026-11-25
+SEC-4632,sonarqube:AZ000024,Infra Platform,To Do,2026-11-19
+SEC-4633,sonarqube:AZ000025,Payments,To Do,2026-11-20
+SEC-4634,sonarqube:AZ000026,Payments,In Progress,2026-11-27
+SEC-4637,sonarqube:AZ000029,Payments,To Do,2026-11-26
+SEC-4638,sonarqube:AZ000030,Payments,In Review,2026-11-26
+SEC-4640,sonarqube:AZ000032,Payments,In Review,2026-11-19
+SEC-4649,sonarqube:AZ000041,Payments,In Review,2026-11-24
+SEC-4653,sonarqube:AZ000045,Payments,To Do,2026-11-24
+SEC-4657,sonarqube:AZ000049,Payments,To Do,2026-11-25
+SEC-4659,sonarqube:AZ000051,Payments,In Review,2026-11-22
+SEC-4664,sonarqube:AZ000056,Payments,In Progress,2026-11-26
+SEC-4665,sonarqube:AZ000057,Payments,In Review,2026-11-20
+SEC-4668,sonarqube:AZ000060,Payments,To Do,2026-11-17
+SEC-4672,sonarqube:AZ000064,Payments,In Review,2026-11-20
+SEC-4673,sonarqube:AZ000065,Payments,In Progress,2026-11-20
+SEC-4675,sonarqube:AZ000067,Listings,To Do,2026-11-26
+SEC-4677,sonarqube:AZ000069,Listings,To Do,2026-11-17
+SEC-4680,sonarqube:AZ000072,Listings,In Progress,2026-11-20
+SEC-4681,sonarqube:AZ000073,Listings,To Do,2026-11-19
+SEC-4686,sonarqube:AZ000078,Listings,In Progress,2026-11-20
+SEC-4687,sonarqube:AZ000079,Listings,In Progress,2026-11-22
+SEC-4693,sonarqube:AZ000085,Listings,In Progress,2026-11-21
+SEC-4695,sonarqube:AZ000087,Listings,In Review,2026-11-27
+SEC-4696,sonarqube:AZ000088,Listings,In Review,2026-11-21
+SEC-4697,sonarqube:AZ000089,Listings,In Progress,2026-11-27
+SEC-4700,sonarqube:AZ000092,Listings,In Review,2026-11-25
+SEC-4706,sonarqube:AZ000098,Listings,In Review,2026-11-23
+SEC-4707,sonarqube:AZ000099,Listings,To Do,2026-11-18
+SEC-4709,sonarqube:AZ000101,Listings,In Progress,2026-11-25
+SEC-4710,sonarqube:AZ000102,Listings,In Progress,2026-11-27
+SEC-4711,sonarqube:AZ000103,Listings,In Progress,2026-11-24
+SEC-4713,sonarqube:AZ000105,Listings,In Review,2026-11-21
+SEC-4714,sonarqube:AZ000106,Listings,In Review,2026-11-17
+SEC-4715,sonarqube:AZ000107,Listings,In Progress,2026-11-20
+SEC-4716,sonarqube:AZ000108,Listings,In Progress,2026-11-24
+SEC-4719,sonarqube:AZ000111,Listings,To Do,2026-11-22
+SEC-4720,sonarqube:AZ000112,Listings,In Progress,2026-11-23
+SEC-4724,sonarqube:AZ000116,Listings,In Progress,2026-11-24
+SEC-4725,sonarqube:AZ000117,Listings,In Review,2026-11-23
+SEC-4729,sonarqube:AZ000121,Listings,In Progress,2026-11-18
+SEC-4732,sonarqube:AZ000124,Listings,In Review,2026-11-18
+SEC-4735,sonarqube:AZ000127,Listings,In Progress,2026-11-27
+SEC-4739,sonarqube:AZ000131,Search and Discovery,In Progress,2026-11-27
+SEC-4741,sonarqube:AZ000133,Search and Discovery,In Review,2026-11-26
+SEC-4744,sonarqube:AZ000136,Search and Discovery,In Review,2026-11-18
+SEC-4749,sonarqube:AZ000141,Search and Discovery,To Do,2026-11-25
+SEC-4751,sonarqube:AZ000143,Search and Discovery,In Review,2026-11-24
+SEC-4754,sonarqube:AZ000146,Search and Discovery,In Review,2026-11-23
+SEC-4757,sonarqube:AZ000149,Search and Discovery,In Progress,2026-11-25
+SEC-4758,sonarqube:AZ000150,Search and Discovery,In Review,2026-11-18
+SEC-4761,sonarqube:AZ000153,Search and Discovery,To Do,2026-11-21
+SEC-4762,sonarqube:AZ000154,Search and Discovery,In Progress,2026-11-17
+SEC-4763,sonarqube:AZ000155,Search and Discovery,In Progress,2026-11-22
+SEC-4764,sonarqube:AZ000156,Search and Discovery,To Do,2026-11-24
+SEC-4767,sonarqube:AZ000159,Search and Discovery,In Review,2026-11-25
+SEC-4768,sonarqube:AZ000160,Search and Discovery,In Review,2026-11-17
+SEC-4772,sonarqube:AZ000164,Search and Discovery,In Progress,2026-11-18
+SEC-4774,sonarqube:AZ000166,Search and Discovery,In Review,2026-11-24
+SEC-4775,sonarqube:AZ000167,Search and Discovery,In Review,2026-11-27
+SEC-4780,sonarqube:AZ000172,Search and Discovery,In Progress,2026-11-21
+SEC-4782,sonarqube:AZ000174,Mobile,In Progress,2026-11-25
+SEC-4784,sonarqube:AZ000176,Mobile,In Review,2026-11-27
+SEC-4787,sonarqube:AZ000179,Mobile,In Review,2026-11-27
+SEC-4793,sonarqube:AZ000185,Mobile,To Do,2026-11-26
+SEC-4799,sonarqube:AZ000191,Mobile,In Progress,2026-11-27
+SEC-4801,sonarqube:AZ000193,Mobile,To Do,2026-11-19
+SEC-4802,sonarqube:AZ000194,Mobile,To Do,2026-11-21
+SEC-4806,sonarqube:AZ000198,Mobile,In Review,2026-11-22
+SEC-4811,sonarqube:AZ000203,Agent Tools,In Review,2026-11-17
+SEC-4812,sonarqube:AZ000204,Agent Tools,In Progress,2026-11-23
+SEC-4814,sonarqube:AZ000206,Agent Tools,In Review,2026-11-25
+SEC-4816,sonarqube:AZ000208,Agent Tools,In Progress,2026-11-18
+SEC-4817,sonarqube:AZ000209,Agent Tools,In Progress,2026-11-26
+SEC-4819,sonarqube:AZ000211,Agent Tools,In Progress,2026-11-26
+SEC-4820,sonarqube:AZ000212,Agent Tools,In Progress,2026-11-19
+SEC-4821,sonarqube:AZ000213,Agent Tools,In Progress,2026-11-22
+SEC-4822,sonarqube:AZ000214,Agent Tools,In Progress,2026-11-27
+SEC-4823,sonarqube:AZ000215,Agent Tools,In Review,2026-11-22
+SEC-4828,sonarqube:AZ000220,Agent Tools,In Progress,2026-11-25
+SEC-4829,sonarqube:AZ000221,Agent Tools,In Review,2026-11-27
+SEC-4830,sonarqube:AZ000222,Agent Tools,In Progress,2026-11-21
+SEC-4832,sonarqube:AZ000224,Agent Tools,To Do,2026-11-17
+SEC-4834,sonarqube:AZ000226,Agent Tools,In Progress,2026-11-24
+SEC-4836,sonarqube:AZ000228,Agent Tools,To Do,2026-11-23
+SEC-4838,sonarqube:AZ000230,Data Platform,To Do,2026-11-20
+SEC-4840,sonarqube:AZ000232,Data Platform,In Progress,2026-11-19
+SEC-4843,sonarqube:AZ000235,Data Platform,In Progress,2026-11-27
+SEC-4844,sonarqube:AZ000236,Data Platform,To Do,2026-11-17
+SEC-4847,sonarqube:AZ000239,Data Platform,Done,2026-11-17
+SEC-4848,sonarqube:AZ000240,Data Platform,In Review,2026-11-19
+SEC-4854,sonarqube:AZ000246,Data Platform,To Do,2026-11-27
+SEC-4855,sonarqube:AZ000247,Data Platform,To Do,2026-11-27
+SEC-4857,sonarqube:AZ000249,Infra Platform,In Progress,2026-11-23
+SEC-4859,sonarqube:AZ000251,Infra Platform,To Do,2026-11-17
+SEC-4860,sonarqube:AZ000252,Infra Platform,In Review,2026-11-19
+SEC-4862,sonarqube:AZ000254,Infra Platform,In Review,2026-11-25
+SEC-4868,sonarqube:AZ000260,Infra Platform,In Review,2026-11-24
+SEC-4869,sonarqube:AZ000261,Infra Platform,To Do,2026-11-21
+SEC-4874,sonarqube:AZ000266,Infra Platform,In Review,2026-11-23
+SEC-4876,sonarqube:AZ000268,Infra Platform,To Do,2026-11-24
+SEC-4878,sonarqube:AZ000270,Infra Platform,In Review,2026-11-18
+SEC-4881,sonarqube:AZ000273,Infra Platform,In Progress,2026-11-20
+SEC-4883,sonarqube:AZ000275,Infra Platform,In Progress,2026-11-26
+SEC-4885,cnapp:CN-00004,Payments,In Review,2026-11-26
+SEC-4886,cnapp:CN-00005,Payments,In Review,2026-11-18
+SEC-4888,cnapp:CN-00007,Payments,In Progress,2026-11-24
+SEC-4890,cnapp:CN-00009,Listings,To Do,2026-11-23
+SEC-4894,cnapp:CN-00013,Search and Discovery,In Progress,2026-11-18
+SEC-4895,cnapp:CN-00014,Search and Discovery,In Progress,2026-11-26
+SEC-4897,cnapp:CN-00016,Search and Discovery,To Do,2026-11-21
+SEC-4898,cnapp:CN-00017,Mobile,In Progress,2026-11-24
+SEC-4901,cnapp:CN-00020,Data Platform,In Review,2026-11-17
+SEC-4903,cnapp:CN-00022,Infra Platform,To Do,2026-11-27
+SEC-4906,cnapp:CN-00025,Payments,In Progress,2026-11-24
+SEC-4912,cnapp:CN-00031,Payments,To Do,2026-11-18
+SEC-4916,cnapp:CN-00035,Payments,In Review,2026-11-18
+SEC-4919,cnapp:CN-00038,Payments,To Do,2026-11-22
+SEC-4920,cnapp:CN-00039,Payments,To Do,2026-11-20
+SEC-4921,cnapp:CN-00040,Payments,In Review,2026-11-25
+SEC-4923,cnapp:CN-00042,Payments,To Do,2026-11-17
+SEC-4934,cnapp:CN-00053,Listings,In Review,2026-11-26
+SEC-4935,cnapp:CN-00054,Listings,In Progress,2026-11-17
+SEC-4940,cnapp:CN-00059,Listings,To Do,2026-11-26
+SEC-4941,cnapp:CN-00060,Listings,In Progress,2026-11-19
+SEC-4942,cnapp:CN-00061,Listings,In Progress,2026-11-24
+SEC-4945,cnapp:CN-00064,Listings,To Do,2026-11-26
+SEC-4950,cnapp:CN-00069,Listings,In Review,2026-11-23
+SEC-4953,cnapp:CN-00072,Listings,In Progress,2026-11-22
+SEC-4956,cnapp:CN-00075,Listings,In Review,2026-11-17
+SEC-4957,cnapp:CN-00076,Listings,In Review,2026-11-17
+SEC-4960,cnapp:CN-00079,Listings,In Progress,2026-11-17
+SEC-4961,cnapp:CN-00080,Listings,In Progress,2026-11-27
+SEC-4969,cnapp:CN-00088,Listings,In Review,2026-11-21
+SEC-4970,cnapp:CN-00089,Search and Discovery,In Progress,2026-11-18
+SEC-4972,cnapp:CN-00091,Search and Discovery,In Review,2026-11-17
+SEC-4974,cnapp:CN-00093,Search and Discovery,In Progress,2026-11-27
+SEC-4975,cnapp:CN-00094,Search and Discovery,In Progress,2026-11-17
+SEC-4976,cnapp:CN-00095,Search and Discovery,In Progress,2026-11-24
+SEC-4977,cnapp:CN-00096,Search and Discovery,In Progress,2026-11-26
+SEC-4979,cnapp:CN-00098,Search and Discovery,In Progress,2026-11-25
+SEC-4984,cnapp:CN-00103,Search and Discovery,In Review,2026-11-25
+SEC-4985,cnapp:CN-00104,Search and Discovery,To Do,2026-11-20
+SEC-4986,cnapp:CN-00105,Search and Discovery,In Progress,2026-11-25
+SEC-4987,cnapp:CN-00106,Search and Discovery,To Do,2026-11-23
+SEC-4988,cnapp:CN-00107,Search and Discovery,To Do,2026-11-19
+SEC-4990,cnapp:CN-00109,Search and Discovery,To Do,2026-11-19
+SEC-4994,cnapp:CN-00113,Search and Discovery,In Review,2026-11-25
+SEC-4995,cnapp:CN-00114,Search and Discovery,To Do,2026-11-24
+SEC-4999,cnapp:CN-00118,Mobile,In Progress,2026-11-20
+SEC-5000,cnapp:CN-00119,Mobile,In Progress,2026-11-23
+SEC-5003,cnapp:CN-00122,Mobile,In Progress,2026-11-25
+SEC-5009,cnapp:CN-00128,Mobile,In Progress,2026-11-19
+SEC-5012,cnapp:CN-00131,Mobile,To Do,2026-11-21
+SEC-5016,cnapp:CN-00135,Mobile,In Progress,2026-11-23
+SEC-5017,cnapp:CN-00136,Mobile,In Progress,2026-11-23
+SEC-5024,cnapp:CN-00143,Agent Tools,In Review,2026-11-20
+SEC-5026,cnapp:CN-00145,Agent Tools,To Do,2026-11-18
+SEC-5027,cnapp:CN-00146,Agent Tools,In Review,2026-11-22
+SEC-5028,cnapp:CN-00147,Agent Tools,In Progress,2026-11-17
+SEC-5029,cnapp:CN-00148,Agent Tools,In Progress,2026-11-21
+SEC-5031,cnapp:CN-00150,Agent Tools,To Do,2026-11-18
+SEC-5033,cnapp:CN-00152,Agent Tools,In Review,2026-11-17
+SEC-5036,cnapp:CN-00155,Agent Tools,To Do,2026-11-17
+SEC-5038,cnapp:CN-00157,Agent Tools,In Review,2026-11-20
+SEC-5039,cnapp:CN-00158,Agent Tools,In Progress,2026-11-26
+SEC-5040,cnapp:CN-00159,Agent Tools,Done,2026-11-27
+SEC-5041,cnapp:CN-00160,Data Platform,In Review,2026-11-25
+SEC-5046,cnapp:CN-00165,Data Platform,In Progress,2026-11-18
+SEC-5047,cnapp:CN-00166,Data Platform,In Progress,2026-11-25
+SEC-5051,cnapp:CN-00170,Data Platform,In Review,2026-11-27
+SEC-5052,cnapp:CN-00171,Data Platform,In Review,2026-11-18
+SEC-5054,cnapp:CN-00173,Data Platform,To Do,2026-11-21
+SEC-5055,cnapp:CN-00174,Data Platform,To Do,2026-11-27
+SEC-5057,cnapp:CN-00176,Data Platform,To Do,2026-11-23
+SEC-5058,cnapp:CN-00177,Data Platform,In Review,2026-11-26
+SEC-5060,cnapp:CN-00179,Data Platform,In Progress,2026-11-26
+SEC-5062,cnapp:CN-00181,Infra Platform,To Do,2026-11-24
+SEC-5063,cnapp:CN-00182,Infra Platform,In Progress,2026-11-23
+SEC-5064,cnapp:CN-00183,Infra Platform,In Review,2026-11-20
+SEC-5065,cnapp:CN-00184,Infra Platform,In Review,2026-11-20
+SEC-5067,cnapp:CN-00186,Infra Platform,To Do,2026-11-17
+SEC-5068,cnapp:CN-00187,Infra Platform,In Review,2026-11-27
+SEC-5069,cnapp:CN-00188,Infra Platform,In Progress,2026-11-24
+SEC-5073,cnapp:CN-00192,Infra Platform,To Do,2026-11-18
+SEC-5074,cnapp:CN-00193,Infra Platform,In Review,2026-11-17
+SEC-5077,cnapp:CN-00196,Infra Platform,In Review,2026-11-24
+SEC-5078,cnapp:CN-00197,Infra Platform,To Do,2026-11-17
+SEC-5079,securityhub:mock-00003,Payments,To Do,2026-11-21
+SEC-5080,securityhub:mock-00004,Payments,To Do,2026-11-24
+SEC-5081,securityhub:mock-00005,Payments,In Progress,2026-11-26
+SEC-5082,securityhub:mock-00006,Payments,In Progress,2026-11-19
+SEC-5083,securityhub:mock-00007,Payments,In Progress,2026-11-20
+SEC-5087,securityhub:mock-00011,Search and Discovery,In Progress,2026-11-20
+SEC-5088,securityhub:mock-00012,Search and Discovery,To Do,2026-11-22
+SEC-5089,securityhub:mock-00013,Mobile,In Progress,2026-11-24
+SEC-5091,securityhub:mock-00015,Agent Tools,To Do,2026-11-20
+SEC-5092,securityhub:mock-00016,Agent Tools,In Review,2026-11-18
+SEC-5093,securityhub:mock-00017,Data Platform,In Progress,2026-11-19
+SEC-5094,securityhub:mock-00018,Data Platform,In Progress,2026-11-24
+SEC-5095,securityhub:mock-00019,Infra Platform,In Progress,2026-11-24
+SEC-5111,securityhub:mock-00035,Payments,To Do,2026-11-18
+SEC-5112,securityhub:mock-00036,Payments,In Progress,2026-11-21
+SEC-5114,securityhub:mock-00038,Payments,In Progress,2026-11-17
+SEC-5117,securityhub:mock-00041,Payments,To Do,2026-11-18
+SEC-5118,securityhub:mock-00042,Payments,To Do,2026-11-26
+SEC-5120,securityhub:mock-00044,Payments,To Do,2026-11-17
+SEC-5122,securityhub:mock-00046,Payments,To Do,2026-11-21
+SEC-5123,securityhub:mock-00047,Payments,In Progress,2026-11-19
+SEC-5126,securityhub:mock-00050,Payments,In Review,2026-11-19
+SEC-5130,securityhub:mock-00054,Payments,In Progress,2026-11-24
+SEC-5131,securityhub:mock-00055,Listings,In Progress,2026-11-26
+SEC-5133,securityhub:mock-00057,Listings,Done,2026-11-17
+SEC-5134,securityhub:mock-00058,Listings,In Review,2026-11-20
+SEC-5139,securityhub:mock-00063,Listings,To Do,2026-11-24
+SEC-5140,securityhub:mock-00064,Listings,To Do,2026-11-18
+SEC-5143,securityhub:mock-00067,Listings,In Progress,2026-11-23
+SEC-5145,securityhub:mock-00069,Listings,To Do,2026-11-23
+SEC-5146,securityhub:mock-00070,Listings,In Review,2026-11-18
+SEC-5148,securityhub:mock-00072,Listings,To Do,2026-11-17
+SEC-5150,securityhub:mock-00074,Listings,In Review,2026-11-27
+SEC-5151,securityhub:mock-00075,Listings,In Progress,2026-11-27
+SEC-5158,securityhub:mock-00082,Search and Discovery,To Do,2026-11-17
+SEC-5160,securityhub:mock-00084,Search and Discovery,In Review,2026-11-21
+SEC-5162,securityhub:mock-00086,Search and Discovery,To Do,2026-11-21
+SEC-5165,securityhub:mock-00089,Search and Discovery,To Do,2026-11-19
+SEC-5170,securityhub:mock-00094,Search and Discovery,In Review,2026-11-24
+SEC-5173,securityhub:mock-00097,Search and Discovery,In Review,2026-11-20
+SEC-5174,securityhub:mock-00098,Search and Discovery,To Do,2026-11-17
+SEC-5175,securityhub:mock-00099,Search and Discovery,In Progress,2026-11-25
+SEC-5178,securityhub:mock-00102,Search and Discovery,In Progress,2026-11-24
+SEC-5179,securityhub:mock-00103,Search and Discovery,In Progress,2026-11-17
+SEC-5180,securityhub:mock-00104,Search and Discovery,To Do,2026-11-19
+SEC-5182,securityhub:mock-00106,Search and Discovery,In Progress,2026-11-27
+SEC-5188,securityhub:mock-00112,Mobile,In Progress,2026-11-25
+SEC-5189,securityhub:mock-00113,Mobile,In Progress,2026-11-20
+SEC-5193,securityhub:mock-00117,Mobile,To Do,2026-11-19
+SEC-5196,securityhub:mock-00120,Mobile,In Review,2026-11-18
+SEC-5201,securityhub:mock-00125,Agent Tools,To Do,2026-11-24
+SEC-5202,securityhub:mock-00126,Agent Tools,To Do,2026-11-20
+SEC-5206,securityhub:mock-00130,Agent Tools,In Progress,2026-11-23
+SEC-5208,securityhub:mock-00132,Agent Tools,To Do,2026-11-23
+SEC-5214,securityhub:mock-00138,Data Platform,In Review,2026-11-24
+SEC-5217,securityhub:mock-00141,Data Platform,In Progress,2026-11-19
+SEC-5218,securityhub:mock-00142,Data Platform,In Progress,2026-11-17
+SEC-5220,securityhub:mock-00144,Infra Platform,In Review,2026-11-27
+SEC-5221,securityhub:mock-00145,Infra Platform,In Progress,2026-11-27
+SEC-5223,securityhub:mock-00147,Infra Platform,In Review,2026-11-21
+SEC-5226,securityhub:mock-00150,Infra Platform,To Do,2026-11-20
+SEC-5229,securityhub:mock-00153,Infra Platform,In Progress,2026-11-22
+SEC-5236,securityhub:mock-00160,Infra Platform,To Do,2026-11-27
+SEC-5240,acunetix:ACX-00002,Payments,To Do,2026-11-26
+SEC-5241,acunetix:ACX-00003,Payments,In Progress,2026-11-24
+SEC-5243,acunetix:ACX-00005,Listings,In Progress,2026-11-24
+SEC-5244,acunetix:ACX-00006,Listings,In Review,2026-11-22
+SEC-5245,acunetix:ACX-00007,Agent Tools,To Do,2026-11-20
+SEC-5246,acunetix:ACX-00008,Agent Tools,In Progress,2026-11-18
+SEC-5247,acunetix:ACX-00009,Data Platform,In Progress,2026-11-27
+SEC-5250,acunetix:ACX-00012,Payments,To Do,2026-11-26
+SEC-5251,acunetix:ACX-00013,Payments,In Review,2026-11-26
+SEC-5254,acunetix:ACX-00016,Payments,In Review,2026-11-24
+SEC-5255,acunetix:ACX-00017,Payments,To Do,2026-11-20
+SEC-5256,acunetix:ACX-00018,Listings,In Progress,2026-11-24
+SEC-5257,acunetix:ACX-00019,Listings,In Review,2026-11-27
+SEC-5258,acunetix:ACX-00020,Listings,In Review,2026-11-25
+SEC-5259,acunetix:ACX-00021,Listings,In Review,2026-11-20
+SEC-5260,acunetix:ACX-00022,Listings,In Review,2026-11-17
+SEC-5261,acunetix:ACX-00023,Listings,In Progress,2026-11-19
+SEC-5266,acunetix:ACX-00028,Data Platform,In Progress,2026-11-26
+SEC-5267,acunetix:ACX-00029,Data Platform,In Review,2026-11-26
+SEC-5268,acunetix:ACX-00030,Data Platform,In Review,2026-11-27
+SEC-5269,acunetix:ACX-00031,Data Platform,To Do,2026-11-23
+SEC-5271,acunetix:ACX-00033,Infra Platform,In Review,2026-11-19
+SEC-5274,trivy:TRV-S-0003,Payments,In Review,2026-11-19
+SEC-5275,trivy:TRV-S-0004,Payments,In Review,2026-11-22
+SEC-5276,trivy:TRV-S-0005,Mobile,In Review,2026-11-26
+SEC-5277,trivy:TRV-S-0006,Listings,To Do,2026-11-25
+SEC-5278,trivy:TRV-S-0007,Listings,In Review,2026-11-22
+SEC-5279,trivy:TRV-S-0008,Search and Discovery,In Review,2026-11-18
+SEC-5280,trivy:TRV-S-0009,Agent Tools,In Review,2026-11-20
+SEC-5281,vapt:VAPT-26-002,Payments,In Progress,2026-11-26
+SEC-5283,vapt:VAPT-26-004,Payments,In Progress,2026-11-26
+SEC-5284,vapt:VAPT-26-005,Listings,To Do,2026-11-26
+SEC-5285,vapt:VAPT-26-006,Search and Discovery,In Review,2026-11-26
+SEC-5286,vapt:VAPT-26-007,Search and Discovery,In Progress,2026-11-18
+SEC-5287,vapt:VAPT-26-008,Payments,In Review,2026-11-24
+SEC-5288,vapt:VAPT-26-009,Listings,To Do,2026-11-19
+SEC-5290,vapt:VAPT-26-011,Search and Discovery,To Do,2026-11-25
+SEC-5291,vapt:VAPT-26-012,Mobile,In Progress,2026-11-22
+SEC-5292,vapt:VAPT-26-013,Data Platform,To Do,2026-11-18
+SEC-5297,edr:EDR-00004,Listings,In Progress,2026-11-23
+SEC-5299,edr:EDR-00006,Mobile,In Progress,2026-11-22
+SEC-5300,edr:EDR-00007,Agent Tools,To Do,2026-11-21
+SEC-5302,edr:EDR-00009,Listings,To Do,2026-11-19
+SEC-5305,edr:EDR-00012,Search and Discovery,In Review,2026-11-20
+SEC-5312,edr:EDR-00019,Data Platform,In Progress,2026-11-24
+SEC-5315,edr:EDR-00022,Infra Platform,In Progress,2026-11-17

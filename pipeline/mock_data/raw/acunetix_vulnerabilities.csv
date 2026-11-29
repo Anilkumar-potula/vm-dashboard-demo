@@ -1,0 +1,39 @@
+Vulnerability ID,Target URL,Name,Severity,First Seen,Status
+ACX-00001,https://experiment-store.example.com,Remote code execution via template injection,Critical,2026-11-24,Open
+ACX-00002,https://payments-pricing.example.com,Stored cross-site scripting,High,2026-10-08,Open
+ACX-00003,https://payments-refunds.example.com,Server version disclosure,Informational,2026-04-21,Open
+ACX-00004,https://floorplans.example.com,Reflected cross-site scripting,Medium,2026-06-30,Open
+ACX-00005,https://media-upload.example.com,Weak TLS configuration,Medium,2026-08-05,Open
+ACX-00006,https://listing-events.example.com,Stored cross-site scripting,High,2026-10-13,Open
+ACX-00007,https://contracts.example.com,Server-side request forgery,High,2026-09-05,Open
+ACX-00008,https://notifications.example.com,Weak TLS configuration,Medium,2026-07-05,Open
+ACX-00009,https://data-quality.example.com,Open redirect,Medium,2026-07-07,Open
+ACX-00010,https://payments-pricing.example.com,Reflected cross-site scripting,Medium,2026-09-30,Open
+ACX-00011,https://payments-gateway.example.com,Weak TLS configuration,Medium,2026-11-06,Open
+ACX-00012,https://payments-invoice-service.example.com,Reflected cross-site scripting,Medium,2026-09-15,Open
+ACX-00013,https://checkout-web.example.com,Insecure direct object reference,High,2026-11-01,Open
+ACX-00014,https://payments-card-vault.example.com,Cookie without Secure flag,Low,2026-11-03,Open
+ACX-00015,https://checkout-web.example.com,Reflected cross-site scripting,Medium,2026-10-29,Open
+ACX-00016,https://payments-pricing.example.com,Missing CSRF token,Medium,2026-09-03,Open
+ACX-00017,https://checkout-web.example.com,Server-side request forgery,High,2026-11-10,Open
+ACX-00018,https://listing-sitemap.example.com,Reflected cross-site scripting,Medium,2026-09-08,Open
+ACX-00019,https://translations.example.com,Server-side request forgery,High,2026-11-22,Open
+ACX-00020,https://listing-sitemap.example.com,Weak TLS configuration,Medium,2026-09-19,Open
+ACX-00021,https://listing-import.example.com,Open redirect,Medium,2026-10-16,Open
+ACX-00022,https://valuation-api.example.com,Server-side request forgery,High,2026-11-18,Open
+ACX-00023,https://listing-import.example.com,Insecure direct object reference,High,2026-11-21,Open
+ACX-00024,https://search-api.example.com,Reflected cross-site scripting,Medium,2026-10-28,Open
+ACX-00025,https://crm-web.example.com,Weak TLS configuration,Medium,2026-09-11,Open
+ACX-00026,https://reports-web.example.com,Open redirect,Medium,2026-10-30,Open
+ACX-00027,https://schema-registry.example.com,Open redirect,Medium,2026-09-05,Open
+ACX-00028,https://data-quality.example.com,Missing CSRF token,Medium,2026-11-22,Open
+ACX-00029,https://experiment-store.example.com,Missing CSRF token,Medium,2026-10-21,Open
+ACX-00030,https://experiment-store.example.com,Stored cross-site scripting,High,2026-10-29,Open
+ACX-00031,https://schema-registry.example.com,Open redirect,Medium,2026-10-18,Open
+ACX-00032,https://experiment-store.example.com,Open redirect,Medium,2026-10-25,Open
+ACX-00033,https://ci-runners.example.com,Reflected cross-site scripting,Medium,2026-11-20,Open
+ACX-00034,https://backup-jobs.example.com,Open redirect,Medium,2026-10-02,Open
+ACX-00035,https://ci-runners.example.com,Missing HSTS header,Low,2026-09-29,Open
+ACX-00036,https://old-agent-widget.example.com,Reflected cross-site scripting,Medium,2026-11-19,Open
+ACX-00037,https://old-agent-widget.example.com,Open redirect,Medium,2026-09-27,Open
+ACX-00038,https://old-agent-widget.example.com,Open redirect,Medium,2026-10-14,Open

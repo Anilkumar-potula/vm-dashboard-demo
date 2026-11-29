@@ -1,0 +1,121 @@
+service,team,base_image,on_hardened_image,migrated_on,target_quarter
+payments-gateway,Payments,dhi.io/node:22,yes,2026-11-23,
+payments-ledger,Payments,dhi.io/python:3.13,yes,2026-09-08,
+payments-refunds,Payments,dhi.io/golang:1.25,yes,2026-11-10,
+payments-payouts,Payments,dhi.io/java:21,yes,2026-08-20,
+payments-billing-api,Payments,alpine:3.18,no,,2027-Q1
+payments-invoice-service,Payments,openjdk:17,no,,2027-Q1
+payments-fraud-rules,Payments,ubuntu:22.04,no,,2026-Q4
+payments-card-vault,Payments,openjdk:17,no,,2026-Q4
+payments-wallet,Payments,ubuntu:22.04,no,,2026-Q4
+payments-settlement,Payments,python:3.11-slim,no,,2026-Q4
+payments-pricing,Payments,python:3.11-slim,no,,2027-Q1
+payments-tax-engine,Payments,alpine:3.18,no,,2026-Q4
+checkout-web,Payments,python:3.11-slim,no,,2027-Q1
+payments-subscriptions,Payments,python:3.11-slim,no,,2026-Q4
+listing-api,Listings,dhi.io/python:3.13,yes,2026-08-22,
+listing-web,Listings,dhi.io/node:22,yes,2026-09-12,
+media-upload,Listings,dhi.io/python:3.13,yes,2026-10-21,
+image-resizer,Listings,dhi.io/java:21,yes,2026-10-18,
+moderation,Listings,dhi.io/python:3.13,yes,2026-09-25,
+listing-import,Listings,dhi.io/python:3.13,yes,2026-10-20,
+price-history,Listings,dhi.io/golang:1.25,yes,2026-08-05,
+floorplans,Listings,dhi.io/node:22,yes,2026-10-06,
+project-pages,Listings,dhi.io/java:21,yes,2026-10-17,
+agent-feed,Listings,python:3.11-slim,no,,2027-Q1
+listing-events,Listings,ubuntu:22.04,no,,2026-Q4
+geo-tagging,Listings,alpine:3.18,no,,2027-Q1
+translations,Listings,python:3.11-slim,no,,2026-Q4
+listing-admin,Listings,python:3.11-slim,no,,2026-Q4
+dedupe-jobs,Listings,ubuntu:22.04,no,,2026-Q4
+valuation-api,Listings,alpine:3.18,no,,2027-Q1
+virtual-tours,Listings,ubuntu:22.04,no,,2026-Q4
+listing-sitemap,Listings,openjdk:17,no,,2026-Q4
+bulk-edit,Listings,openjdk:17,no,,2026-Q4
+listing-alerts,Listings,alpine:3.18,no,,2027-Q1
+listing-api-worker1,Listings,openjdk:17,no,,2026-Q4
+listing-web-worker1,Listings,openjdk:17,no,,2026-Q4
+search-api,Search and Discovery,dhi.io/python:3.13,yes,2026-08-19,
+search-web,Search and Discovery,dhi.io/java:21,yes,2026-08-03,
+ranking,Search and Discovery,dhi.io/node:22,yes,2026-09-19,
+autocomplete,Search and Discovery,dhi.io/golang:1.25,yes,2026-08-12,
+indexer,Search and Discovery,dhi.io/node:22,yes,2026-08-05,
+recommendations,Search and Discovery,dhi.io/node:22,yes,2026-09-20,
+saved-search,Search and Discovery,dhi.io/java:21,yes,2026-11-13,
+map-search,Search and Discovery,dhi.io/python:3.13,yes,2026-11-05,
+query-logs,Search and Discovery,alpine:3.18,no,,2026-Q4
+synonyms,Search and Discovery,openjdk:17,no,,2026-Q4
+search-gateway,Search and Discovery,alpine:3.18,no,,2027-Q1
+facets,Search and Discovery,ubuntu:22.04,no,,2026-Q4
+related-listings,Search and Discovery,python:3.11-slim,no,,2026-Q4
+location-graph,Search and Discovery,alpine:3.18,no,,2027-Q1
+trending,Search and Discovery,ubuntu:22.04,no,,2026-Q4
+seo-pages,Search and Discovery,alpine:3.18,no,,2027-Q1
+search-experiments,Search and Discovery,ubuntu:22.04,no,,2027-Q1
+search-api-worker1,Search and Discovery,ubuntu:22.04,no,,2027-Q1
+mobile-app-config,Mobile,dhi.io/java:21,yes,2026-11-22,
+mobile-ios-app,Mobile,dhi.io/node:22,yes,2026-08-12,
+mobile-android-app,Mobile,dhi.io/python:3.13,yes,2026-10-28,
+mobile-push-service,Mobile,alpine:3.18,no,,2027-Q1
+mobile-deep-links,Mobile,node:20,no,,2026-Q4
+mobile-app-bff,Mobile,python:3.11-slim,no,,2026-Q4
+mobile-feature-flags,Mobile,node:20,no,,2026-Q4
+mobile-crash-relay,Mobile,python:3.11-slim,no,,2027-Q1
+mobile-app-assets,Mobile,python:3.11-slim,no,,2026-Q4
+mobile-release-tools,Mobile,openjdk:17,no,,2027-Q1
+crm-web,Agent Tools,dhi.io/node:22,yes,2026-07-30,
+crm-api,Agent Tools,dhi.io/golang:1.25,yes,2026-08-31,
+lead-router,Agent Tools,dhi.io/golang:1.25,yes,2026-08-25,
+agent-portal,Agent Tools,dhi.io/golang:1.25,yes,2026-08-27,
+calendar-sync,Agent Tools,dhi.io/node:22,yes,2026-08-13,
+messaging,Agent Tools,dhi.io/python:3.13,yes,2026-08-26,
+agent-billing,Agent Tools,dhi.io/node:22,yes,2026-11-17,
+reports-web,Agent Tools,python:3.11-slim,no,,2026-Q4
+lead-scoring,Agent Tools,python:3.11-slim,no,,2026-Q4
+agent-onboarding,Agent Tools,ubuntu:22.04,no,,2026-Q4
+contracts,Agent Tools,openjdk:17,no,,2026-Q4
+agent-mobile-api,Agent Tools,node:20,no,,2027-Q1
+notifications,Agent Tools,ubuntu:22.04,no,,2026-Q4
+agent-search,Agent Tools,openjdk:17,no,,2026-Q4
+crm-web-worker1,Agent Tools,python:3.11-slim,no,,2026-Q4
+crm-api-worker1,Agent Tools,python:3.11-slim,no,,2027-Q1
+airflow-dags,Data Platform,dhi.io/node:22,yes,2026-10-25,
+ingest-api,Data Platform,dhi.io/java:21,yes,2026-08-06,
+warehouse-models,Data Platform,dhi.io/golang:1.25,yes,2026-08-26,
+event-collector,Data Platform,dhi.io/golang:1.25,yes,2026-08-05,
+stream-processor,Data Platform,dhi.io/python:3.13,yes,2026-09-21,
+data-catalog,Data Platform,dhi.io/python:3.13,yes,2026-11-17,
+ml-features,Data Platform,python:3.11-slim,no,,2026-Q4
+experiment-store,Data Platform,openjdk:17,no,,2026-Q4
+export-jobs,Data Platform,alpine:3.18,no,,2026-Q4
+bi-connectors,Data Platform,alpine:3.18,no,,2026-Q4
+schema-registry,Data Platform,python:3.11-slim,no,,2026-Q4
+cdc-pipeline,Data Platform,python:3.11-slim,no,,2027-Q1
+data-quality,Data Platform,python:3.11-slim,no,,2026-Q4
+lakehouse-jobs,Data Platform,node:20,no,,2026-Q4
+metrics-api,Data Platform,alpine:3.18,no,,2026-Q4
+airflow-dags-worker1,Data Platform,alpine:3.18,no,,2026-Q4
+ingest-api-worker1,Data Platform,openjdk:17,no,,2027-Q1
+warehouse-models-worker1,Data Platform,openjdk:17,no,,2026-Q4
+event-collector-worker1,Data Platform,node:20,no,,2026-Q4
+stream-processor-worker1,Data Platform,ubuntu:22.04,no,,2026-Q4
+terraform-modules,Infra Platform,dhi.io/python:3.13,yes,2026-11-13,
+k8s-manifests,Infra Platform,dhi.io/node:22,yes,2026-10-25,
+ci-runners,Infra Platform,dhi.io/golang:1.25,yes,2026-09-07,
+base-images,Infra Platform,dhi.io/python:3.13,yes,2026-09-07,
+service-mesh,Infra Platform,dhi.io/node:22,yes,2026-08-25,
+dns-automation,Infra Platform,dhi.io/node:22,yes,2026-11-19,
+secrets-operator,Infra Platform,dhi.io/node:22,yes,2026-09-03,
+observability,Infra Platform,dhi.io/golang:1.25,yes,2026-10-25,
+log-shipper,Infra Platform,dhi.io/java:21,yes,2026-09-05,
+cost-reports,Infra Platform,alpine:3.18,no,,2027-Q1
+backup-jobs,Infra Platform,node:20,no,,2027-Q1
+edge-proxy,Infra Platform,openjdk:17,no,,2026-Q4
+auth-gateway,Infra Platform,alpine:3.18,no,,2026-Q4
+platform-cli,Infra Platform,openjdk:17,no,,2026-Q4
+golden-paths,Infra Platform,openjdk:17,no,,2027-Q1
+status-page,Infra Platform,openjdk:17,no,,2026-Q4
+terraform-modules-worker1,Infra Platform,ubuntu:22.04,no,,2027-Q1
+k8s-manifests-worker1,Infra Platform,ubuntu:22.04,no,,2026-Q4
+ci-runners-worker1,Infra Platform,python:3.11-slim,no,,2026-Q4
+base-images-worker1,Infra Platform,alpine:3.18,no,,2026-Q4

@@ -1,0 +1,34 @@
+{
+  "leadership_channel": "#sec-vm-leadership",
+  "security_alerts_channel": "#security-alerts",
+  "teams": {
+    "Payments": {
+      "slug": "pay",
+      "channel": "#team-pay-security"
+    },
+    "Listings": {
+      "slug": "lst",
+      "channel": "#team-lst-security"
+    },
+    "Search and Discovery": {
+      "slug": "srch",
+      "channel": "#team-srch-security"
+    },
+    "Mobile": {
+      "slug": "mob",
+      "channel": "#team-mob-security"
+    },
+    "Agent Tools": {
+      "slug": "agt",
+      "channel": "#team-agt-security"
+    },
+    "Data Platform": {
+      "slug": "data",
+      "channel": "#team-data-security"
+    },
+    "Infra Platform": {
+      "slug": "infra",
+      "channel": "#team-infra-security"
+    }
+  }
+}

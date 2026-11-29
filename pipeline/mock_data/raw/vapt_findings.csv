@@ -1,0 +1,15 @@
+finding_id,engagement,asset,title,severity,cvss,reported_on,status
+VAPT-26-001,external,checkout-web,Authentication bypass on partner login,Critical,9.5,2026-11-24,open
+VAPT-26-002,internal,payments-billing-api,Clickjacking on static pages,Low,1.6,2026-04-29,open
+VAPT-26-003,internal,payments-subscriptions,Verbose error messages reveal stack traces,Medium,5.8,2026-07-21,open
+VAPT-26-004,external,checkout-web,Rate limiting missing on OTP endpoint,Medium,4.5,2026-07-30,open
+VAPT-26-005,external,floorplans,Rate limiting missing on OTP endpoint,Medium,6.4,2026-07-16,open
+VAPT-26-006,external,search-gateway,Broken object-level authorisation on listing API,High,7.0,2026-10-23,open
+VAPT-26-007,external,search-api,Broken object-level authorisation on listing API,High,8.2,2026-09-01,open
+VAPT-26-008,external,payments-invoice-service,Broken object-level authorisation on listing API,High,8.6,2026-11-12,open
+VAPT-26-009,external,media-upload,Broken object-level authorisation on listing API,High,8.3,2026-11-02,open
+VAPT-26-010,internal,location-graph,Verbose error messages reveal stack traces,Medium,6.0,2026-09-05,open
+VAPT-26-011,internal,saved-search,Broken object-level authorisation on listing API,High,9.7,2026-11-07,open
+VAPT-26-012,internal,mobile-app-analytics,Verbose error messages reveal stack traces,Medium,6.5,2026-08-31,open
+VAPT-26-013,internal,metrics-api,Verbose error messages reveal stack traces,Medium,6.1,2026-09-25,open
+VAPT-26-014,internal,log-shipper,Verbose error messages reveal stack traces,Medium,5.9,2026-09-30,open

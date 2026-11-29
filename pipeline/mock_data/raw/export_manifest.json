@@ -1,0 +1,13 @@
+{
+  "exported_at": "2026-11-27T23:00:00Z",
+  "record_counts": {
+    "SonarQube": 284,
+    "Dependabot": 612,
+    "Trivy": 31,
+    "Acunetix": 38,
+    "VAPT": 14,
+    "AWS CSPM": 163,
+    "SentinelOne CNAPP": 197,
+    "SentinelOne EDR": 22
+  }
+}

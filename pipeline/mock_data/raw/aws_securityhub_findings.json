@@ -1,0 +1,3101 @@
+{
+  "Findings": [
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00001",
+      "AwsAccountId": "000000000002",
+      "Title": "S3 bucket with public write access",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "FirstObservedAt": "2026-11-25T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-1"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00002",
+      "AwsAccountId": "000000000002",
+      "Title": "Security group allows 0.0.0.0/0 to port 22 on internet-facing host",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "FirstObservedAt": "2026-11-23T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-2"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00003",
+      "AwsAccountId": "000000000011",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-10-13T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-3"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00004",
+      "AwsAccountId": "000000000011",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-06-24T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-4"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00005",
+      "AwsAccountId": "000000000011",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-15T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-5"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00006",
+      "AwsAccountId": "000000000011",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-09-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-6"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00007",
+      "AwsAccountId": "000000000011",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-07-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-7"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00008",
+      "AwsAccountId": "000000000001",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-07-05T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-8"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00009",
+      "AwsAccountId": "000000000002",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-06-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-9"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00010",
+      "AwsAccountId": "000000000012",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-06-15T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-10"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00011",
+      "AwsAccountId": "000000000004",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-08-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-11"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00012",
+      "AwsAccountId": "000000000014",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-07-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-12"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000005:finding/mock-00013",
+      "AwsAccountId": "000000000005",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-08-25T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-13"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00014",
+      "AwsAccountId": "000000000016",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-14"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000006:finding/mock-00015",
+      "AwsAccountId": "000000000006",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-10-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-15"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00016",
+      "AwsAccountId": "000000000016",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-09-16T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-16"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00017",
+      "AwsAccountId": "000000000017",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-08-15T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-17"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000007:finding/mock-00018",
+      "AwsAccountId": "000000000007",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-02T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-18"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00019",
+      "AwsAccountId": "000000000003",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-06T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-19"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00020",
+      "AwsAccountId": "000000000011",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-20"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00021",
+      "AwsAccountId": "000000000011",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-21"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00022",
+      "AwsAccountId": "000000000011",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-06-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-22"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00023",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-23"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00024",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-17T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-24"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00025",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-25"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00026",
+      "AwsAccountId": "000000000011",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-22T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-26"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00027",
+      "AwsAccountId": "000000000011",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-27"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00028",
+      "AwsAccountId": "000000000001",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-28"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00029",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-08T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-29"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00030",
+      "AwsAccountId": "000000000001",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-09-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-30"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00031",
+      "AwsAccountId": "000000000001",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-08T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-31"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00032",
+      "AwsAccountId": "000000000011",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-21T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-32"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00033",
+      "AwsAccountId": "000000000011",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-22T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-33"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00034",
+      "AwsAccountId": "000000000001",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-10-13T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-34"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00035",
+      "AwsAccountId": "000000000001",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-35"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00036",
+      "AwsAccountId": "000000000011",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-01T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-36"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00037",
+      "AwsAccountId": "000000000001",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-37"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00038",
+      "AwsAccountId": "000000000011",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-03T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-38"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00039",
+      "AwsAccountId": "000000000011",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-03T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-39"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00040",
+      "AwsAccountId": "000000000011",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-40"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00041",
+      "AwsAccountId": "000000000011",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-41"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00042",
+      "AwsAccountId": "000000000011",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "FirstObservedAt": "2026-11-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-42"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00043",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-16T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-43"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00044",
+      "AwsAccountId": "000000000001",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-44"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00045",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-22T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-45"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00046",
+      "AwsAccountId": "000000000001",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-19T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-46"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00047",
+      "AwsAccountId": "000000000001",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-47"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00048",
+      "AwsAccountId": "000000000011",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-08-23T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-48"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00049",
+      "AwsAccountId": "000000000001",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-03T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-49"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00050",
+      "AwsAccountId": "000000000011",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-28T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-50"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00051",
+      "AwsAccountId": "000000000011",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-21T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-51"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00052",
+      "AwsAccountId": "000000000011",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-25T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-52"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000011:finding/mock-00053",
+      "AwsAccountId": "000000000011",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-01T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-53"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000001:finding/mock-00054",
+      "AwsAccountId": "000000000001",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-54"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00055",
+      "AwsAccountId": "000000000002",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-55"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00056",
+      "AwsAccountId": "000000000002",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-13T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-56"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00057",
+      "AwsAccountId": "000000000012",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-57"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00058",
+      "AwsAccountId": "000000000012",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-58"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00059",
+      "AwsAccountId": "000000000002",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-08-24T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-59"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00060",
+      "AwsAccountId": "000000000002",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-14T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-60"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00061",
+      "AwsAccountId": "000000000002",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-61"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00062",
+      "AwsAccountId": "000000000012",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-12T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-62"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00063",
+      "AwsAccountId": "000000000002",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-63"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00064",
+      "AwsAccountId": "000000000002",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-12T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-64"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00065",
+      "AwsAccountId": "000000000012",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-12T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-65"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00066",
+      "AwsAccountId": "000000000012",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-31T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-66"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00067",
+      "AwsAccountId": "000000000012",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-05T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-67"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00068",
+      "AwsAccountId": "000000000012",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-11-10T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-68"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00069",
+      "AwsAccountId": "000000000002",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-69"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00070",
+      "AwsAccountId": "000000000002",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-18T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-70"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00071",
+      "AwsAccountId": "000000000012",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-31T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-71"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00072",
+      "AwsAccountId": "000000000002",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-72"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00073",
+      "AwsAccountId": "000000000002",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-10-01T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-73"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00074",
+      "AwsAccountId": "000000000012",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-06T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-74"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00075",
+      "AwsAccountId": "000000000012",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-75"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00076",
+      "AwsAccountId": "000000000002",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-76"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00077",
+      "AwsAccountId": "000000000002",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-06-14T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-77"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00078",
+      "AwsAccountId": "000000000002",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-05T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-78"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000012:finding/mock-00079",
+      "AwsAccountId": "000000000012",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-29T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-79"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00080",
+      "AwsAccountId": "000000000002",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-11-22T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-80"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000002:finding/mock-00081",
+      "AwsAccountId": "000000000002",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-81"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00082",
+      "AwsAccountId": "000000000004",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-19T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-82"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00083",
+      "AwsAccountId": "000000000004",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-11-02T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-83"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00084",
+      "AwsAccountId": "000000000014",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-84"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00085",
+      "AwsAccountId": "000000000004",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-11T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-85"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00086",
+      "AwsAccountId": "000000000014",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-14T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-86"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00087",
+      "AwsAccountId": "000000000014",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-10T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-87"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00088",
+      "AwsAccountId": "000000000004",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-25T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-88"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00089",
+      "AwsAccountId": "000000000004",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-10-22T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-89"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00090",
+      "AwsAccountId": "000000000014",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-13T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-90"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00091",
+      "AwsAccountId": "000000000014",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-19T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-91"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00092",
+      "AwsAccountId": "000000000014",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-05T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-92"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00093",
+      "AwsAccountId": "000000000014",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-29T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-93"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00094",
+      "AwsAccountId": "000000000014",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-12T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-94"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00095",
+      "AwsAccountId": "000000000004",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-95"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00096",
+      "AwsAccountId": "000000000004",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-96"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00097",
+      "AwsAccountId": "000000000014",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-08-19T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-97"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00098",
+      "AwsAccountId": "000000000014",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "FirstObservedAt": "2026-11-24T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-98"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00099",
+      "AwsAccountId": "000000000004",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-08-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-99"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00100",
+      "AwsAccountId": "000000000004",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-08T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-100"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00101",
+      "AwsAccountId": "000000000004",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-101"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00102",
+      "AwsAccountId": "000000000014",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-102"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000014:finding/mock-00103",
+      "AwsAccountId": "000000000014",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "CRITICAL"
+      },
+      "FirstObservedAt": "2026-11-11T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-103"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00104",
+      "AwsAccountId": "000000000004",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-06-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-104"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00105",
+      "AwsAccountId": "000000000004",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-105"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00106",
+      "AwsAccountId": "000000000004",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-23T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-106"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00107",
+      "AwsAccountId": "000000000004",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-08-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-107"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000004:finding/mock-00108",
+      "AwsAccountId": "000000000004",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-108"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00109",
+      "AwsAccountId": "000000000015",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-08T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-109"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000005:finding/mock-00110",
+      "AwsAccountId": "000000000005",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-110"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00111",
+      "AwsAccountId": "000000000015",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-06-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-111"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00112",
+      "AwsAccountId": "000000000015",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-07-19T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-112"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00113",
+      "AwsAccountId": "000000000015",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-25T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-113"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000005:finding/mock-00114",
+      "AwsAccountId": "000000000005",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-01T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-114"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000005:finding/mock-00115",
+      "AwsAccountId": "000000000005",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-115"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00116",
+      "AwsAccountId": "000000000015",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-03T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-116"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00117",
+      "AwsAccountId": "000000000015",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-11T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-117"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00118",
+      "AwsAccountId": "000000000015",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-16T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-118"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00119",
+      "AwsAccountId": "000000000015",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-02T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-119"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000015:finding/mock-00120",
+      "AwsAccountId": "000000000015",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-09-10T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-120"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00121",
+      "AwsAccountId": "000000000016",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-29T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-121"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000006:finding/mock-00122",
+      "AwsAccountId": "000000000006",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-07-28T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-122"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00123",
+      "AwsAccountId": "000000000016",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-17T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-123"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000006:finding/mock-00124",
+      "AwsAccountId": "000000000006",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-06-16T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-124"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00125",
+      "AwsAccountId": "000000000016",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-125"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00126",
+      "AwsAccountId": "000000000016",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-19T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-126"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000006:finding/mock-00127",
+      "AwsAccountId": "000000000006",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-09T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-127"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000006:finding/mock-00128",
+      "AwsAccountId": "000000000006",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-10T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-128"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00129",
+      "AwsAccountId": "000000000016",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-11-27T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-129"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00130",
+      "AwsAccountId": "000000000016",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-17T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-130"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00131",
+      "AwsAccountId": "000000000016",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-131"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00132",
+      "AwsAccountId": "000000000016",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-21T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-132"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000016:finding/mock-00133",
+      "AwsAccountId": "000000000016",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-06-06T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-133"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000007:finding/mock-00134",
+      "AwsAccountId": "000000000007",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-06T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-134"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000007:finding/mock-00135",
+      "AwsAccountId": "000000000007",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-07T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-135"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00136",
+      "AwsAccountId": "000000000017",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-30T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-136"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00137",
+      "AwsAccountId": "000000000017",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-137"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000007:finding/mock-00138",
+      "AwsAccountId": "000000000007",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-02T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-138"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00139",
+      "AwsAccountId": "000000000017",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-139"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00140",
+      "AwsAccountId": "000000000017",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-140"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000007:finding/mock-00141",
+      "AwsAccountId": "000000000007",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-08-31T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-141"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00142",
+      "AwsAccountId": "000000000017",
+      "Title": "IAM user with administrator access and no MFA",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-23T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-142"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000017:finding/mock-00143",
+      "AwsAccountId": "000000000017",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-10T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-143"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00144",
+      "AwsAccountId": "000000000003",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-17T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-144"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00145",
+      "AwsAccountId": "000000000003",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-07-01T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-145"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00146",
+      "AwsAccountId": "000000000013",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-07-25T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-146"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00147",
+      "AwsAccountId": "000000000003",
+      "Title": "S3 bucket allows public read",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-02T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-147"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00148",
+      "AwsAccountId": "000000000003",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-05T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-148"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00149",
+      "AwsAccountId": "000000000013",
+      "Title": "VPC flow logs disabled in unused region",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-09-11T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-149"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00150",
+      "AwsAccountId": "000000000003",
+      "Title": "RDS snapshot shared publicly",
+      "Severity": {
+        "Label": "HIGH"
+      },
+      "FirstObservedAt": "2026-11-11T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-150"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00151",
+      "AwsAccountId": "000000000003",
+      "Title": "S3 bucket versioning disabled",
+      "Severity": {
+        "Label": "LOW"
+      },
+      "FirstObservedAt": "2026-07-18T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-151"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00152",
+      "AwsAccountId": "000000000013",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-01T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-152"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00153",
+      "AwsAccountId": "000000000013",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-24T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-153"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00154",
+      "AwsAccountId": "000000000003",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-17T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-154"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00155",
+      "AwsAccountId": "000000000013",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-29T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-155"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00156",
+      "AwsAccountId": "000000000003",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-20T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-156"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00157",
+      "AwsAccountId": "000000000003",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-08T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-157"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00158",
+      "AwsAccountId": "000000000003",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-03T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-158"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00159",
+      "AwsAccountId": "000000000003",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-159"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000003:finding/mock-00160",
+      "AwsAccountId": "000000000003",
+      "Title": "CloudTrail log file validation disabled",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-09-28T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-160"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00161",
+      "AwsAccountId": "000000000013",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-26T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-161"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00162",
+      "AwsAccountId": "000000000013",
+      "Title": "Access key older than 90 days",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-10-22T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-162"
+        }
+      ]
+    },
+    {
+      "Id": "arn:aws:securityhub:ap-southeast-1:000000000013:finding/mock-00163",
+      "AwsAccountId": "000000000013",
+      "Title": "EBS volume not encrypted",
+      "Severity": {
+        "Label": "MEDIUM"
+      },
+      "FirstObservedAt": "2026-11-04T00:00:00Z",
+      "Workflow": {
+        "Status": "NEW"
+      },
+      "RecordState": "ACTIVE",
+      "Resources": [
+        {
+          "Type": "AwsS3Bucket",
+          "Id": "arn:aws:s3:::mock-bucket-163"
+        }
+      ]
+    }
+  ]
+}
