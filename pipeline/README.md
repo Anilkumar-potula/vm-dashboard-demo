@@ -1,7 +1,7 @@
 # Vulnerability management status synthesis: mock data and pipeline
 
 This is the mocked data set and the deterministic pipeline behind the sample weekly report in my
-Grab take-home write-up (Scenario 2: Status Synthesis). Running it rebuilds every figure in that
+take-home write-up (Scenario 2: Status Synthesis). Running it rebuilds every figure in that
 report from raw scanner exports.
 
 **All data is synthetic.** Teams, repositories, hosts, URLs and AWS account IDs are invented.

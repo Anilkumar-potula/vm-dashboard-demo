@@ -82,7 +82,7 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
   <header class="vm-head" id="header">
     <div>
       <h1 class="vm-title">Vulnerability Management</h1>
-      <p class="vm-sub">Week ending 27 November 2026 · mocked data for the Grab take-home</p>
+      <p class="vm-sub">Week ending 27 November 2026 · mocked data</p>
     </div>
     <label class="vm-filter" id="team-filter">Team
       <select class="dash-select" data-draw="team-select" aria-label="Team" data-source="team_list"></select>
@@ -835,7 +835,7 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
     const f = d3.format(',');
     const L = [
       `# Vulnerability Management weekly report: ${d.scope}`, '',
-      `**${REPORT_WEEK} · MOCKED DATA for the Grab take-home**`, '',
+      `**${REPORT_WEEK} · MOCKED DATA**`, '',
       `${d.k.scope} has ${f(d.k.total)} open issues, of which ${f(d.k.out_of_sla)} are out of SLA (${window.vmSigned(d.k.out_of_sla_change)} on last week).`, '',
       '## Headline figures', '', '| Measure | This week | Change vs last week |', '|---|---:|---:|',
       ...vmHeadline(d.k).map(([m, v, c]) => `| ${m} | ${f(v)} | ${window.vmSigned(c)} |`), '',
@@ -872,7 +872,7 @@ table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{text-align:left
 </style></head><body>
 <p class="hint">To save as PDF, use your browser's Print command and choose "Save as PDF".</p>
 <h1>Vulnerability Management weekly report: ${vmEsc(d.scope)}</h1>
-<p class="mock">${vmEsc(REPORT_WEEK)} · MOCKED DATA for the Grab take-home</p>
+<p class="mock">${vmEsc(REPORT_WEEK)} · MOCKED DATA</p>
 <p class="lead">${vmEsc(d.k.scope)} has <b>${f(d.k.total)}</b> open issues, of which <b>${f(d.k.out_of_sla)}</b> are out of SLA (${vmEsc(window.vmSigned(d.k.out_of_sla_change))} on last week).</p>
 <div class="cards">${cards}</div>
 <div class="two"><div><h2>Open issues by priority</h2>${table(['Priority', 'Open', 'Out of SLA'], d.prio.map((r, i) => [window.vmPrioLabel[r.priority], f(r.count), f(d.oos[i].count)]), [1, 2])}</div>
